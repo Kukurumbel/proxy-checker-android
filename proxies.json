@@ -11,6 +11,11 @@
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
+   "server": "135.181.74.189",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
    "server": "145.79.7.181",
    "port": 8443,
    "secret": "dd7fd89aa5690699c1375b20a11b6b75ba"
@@ -71,6 +76,11 @@
    "secret": "eeee121e233e90f2720d1154f701937cc5b67777772e636c6f7564666c6172652e636f6d"
   },
   {
+   "server": "91.107.140.144",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
    "server": "91.98.97.225",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -94,11 +104,6 @@
    "server": "All-for-iran.ir.afusbansdkfi.info.",
    "port": 88,
    "secret": "ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d"
-  },
-  {
-   "server": "ams2.tlgfast.com",
-   "port": 443,
-   "secret": "ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d"
   },
   {
    "server": "aptupdate.appnormoor.info",
@@ -471,6 +476,11 @@
    "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
   },
   {
+   "server": "homus.ir.aaacchdaa.info.",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "honar.saheledarya.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -531,11 +541,6 @@
    "secret": "EERighJJvXrFGRMCIMjdCQ"
   },
   {
-   "server": "ir.strobox.info",
-   "port": 443,
-   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
-  },
-  {
    "server": "irl.firemedia.digital",
    "port": 443,
    "secret": "eeadd144b0531c1a9f5947e3cb29dc4fd569726c2e666972656d656469612e6469676974616c"
@@ -549,11 +554,6 @@
    "server": "jhndoes.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "kami25.ashwren.xyz",
-   "port": 443,
-   "secret": "ee779e9f58a7841578350dfd6d464f4620706574726f766963682e7275"
   },
   {
    "server": "lenyma85.ashwren.xyz",
@@ -609,11 +609,6 @@
    "server": "max.kimt.click",
    "port": 443,
    "secret": "ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b"
-  },
-  {
-   "server": "media.maxim-api.com",
-   "port": 18443,
-   "secret": "ee888d29ec050419c2d69ddc04a4bf12d86d656469612e6d6178696d2d6170692e636f6d"
   },
   {
    "server": "mint.paperteapot.com",
@@ -704,11 +699,6 @@
    "server": "nocloudnew.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "noon.begir.co.uk",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
    "server": "north.tealbriar.xyz",
@@ -804,11 +794,6 @@
    "server": "pomi46.kelpmoor.xyz",
    "port": 8443,
    "secret": "eef17c22a56cac8bd46d12b91f8f9e102f62726f777365722e79616e6465782e7275"
-  },
-  {
-   "server": "pony78.ashwren.xyz",
-   "port": 8443,
-   "secret": "ee779e9f58a7841578350dfd6d464f46206f7a6f6e2e7275"
   },
   {
    "server": "predator-artist.top",
@@ -1006,11 +991,6 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "Strait-of-Hormuz.ir.jursdheks.info",
-   "port": 7443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "sub-deal-market.duckdns.org",
    "port": 25687,
    "secret": "ee4405ebc4cbec1ccdd5c207392566c39d3632386532316d2e666931322e6831636c6179642e636c69636b"
@@ -1131,21 +1111,6 @@
    "secret": "eed09fb30e9ba945e3eb272875413c8c9476696f6c657476616c6c65792e76656c76657477696e646f772e6363"
   },
   {
-   "server": "visu60.sorrelbay.xyz",
-   "port": 443,
-   "secret": "ee779e9f58a7841578350dfd6d464f462062726f777365722e79616e6465782e7275"
-  },
-  {
-   "server": "viviri32.kelpmoor.xyz",
-   "port": 8443,
-   "secret": "ee779e9f58a7841578350dfd6d464f46206f7a6f6e2e7275"
-  },
-  {
-   "server": "w1.hiesen-proxy.ru",
-   "port": 443,
-   "secret": "ee19f35317df4dff3cab0202fa96ee51de676f6f676c652e636f6d"
-  },
-  {
    "server": "wbs.regmail.org",
    "port": 443,
    "secret": "ee5610dcb9c93a1c5dd38d965b0462ad2c7762732e7265676d61696c2e6f7267"
@@ -1196,5 +1161,5 @@
    "secret": "ee3af44f54fb6bb24e664d38ffb1a781197a656e6974682e6c616e7465726e6d6f73732e746f70"
   }
  ],
- "count": 239
+ "count": 232
 }
