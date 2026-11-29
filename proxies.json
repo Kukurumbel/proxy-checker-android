@@ -326,7 +326,7 @@
    "secret": "eedd01fa6c1ce39a3563d4d7a6be37faa17777772e626f6f6b696e672e636f6d"
   },
   {
-   "server": "dl.linux-orggv.co.uk",
+   "server": "dl.linux-orgcv.co.uk",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
@@ -1001,6 +1001,16 @@
    "secret": "ee24b61556a3ec49bc0c7a5a7e8525702873746f7261676578782e7370616365"
   },
   {
+   "server": "Strait-of-Hormuz.ir.bcsadwtgd.info.",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "Strait-of-Hormuz.ir.jursdheks.info",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "sub-deal-market.duckdns.org",
    "port": 25687,
    "secret": "ee4405ebc4cbec1ccdd5c207392566c39d3632386532316d2e666931322e6831636c6179642e636c69636b"
@@ -1186,5 +1196,5 @@
    "secret": "ee3af44f54fb6bb24e664d38ffb1a781197a656e6974682e6c616e7465726e6d6f73732e746f70"
   }
  ],
- "count": 237
+ "count": 239
 }
