@@ -46,9 +46,24 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
+   "server": "5.222.20.186",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "server": "5.222.20.63",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
    "server": "5.222.29.195",
    "port": 443,
    "secret": "f0eeb0bd9adc4fd4a93994ee3b2a216b"
+  },
+  {
+   "server": "5.222.31.158",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
   },
   {
    "server": "51.254.130.47",
@@ -114,11 +129,6 @@
    "server": "All-for-iran.ir.afusbansdkfi.info.",
    "port": 88,
    "secret": "ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d"
-  },
-  {
-   "server": "aptupdate.appnormoor.info",
-   "port": 443,
-   "secret": "dd27729feca8dbcd8008c3fa4f12d92793"
   },
   {
    "server": "as.mkim.click",
@@ -206,11 +216,6 @@
    "secret": "2I25nuNyHw_LQKT_Y7XNKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
   },
   {
-   "server": "cdn.divpal.com",
-   "port": 8443,
-   "secret": "dd71889eb517157210d61df330a5f11d95"
-  },
-  {
    "server": "cdnbarrel.org",
    "port": 443,
    "secret": "ee7e417407b715ff26d9fafff34e31a33b686f66662e7275"
@@ -239,11 +244,6 @@
    "server": "citrus.paperteapot.com",
    "port": 443,
    "secret": "eed09fb30e9ba945e3eb272875413c8c946369747275732e7061706572746561706f742e636f6d"
-  },
-  {
-   "server": "citrus.velvetwindow.cc",
-   "port": 443,
-   "secret": "7tCfsw6bqUXj6ycodUE8jJRjaXRydXMudmVsdmV0d2luZG93LmNj"
   },
   {
    "server": "citrus.velvetwindow.cc",
@@ -431,16 +431,6 @@
    "secret": "ee695c0e4188358e4ebb6d7a489185f6a96d742e6772616d2e796f75"
   },
   {
-   "server": "grovewillow.paperteapot.com",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c9467726f766577696c6c6f772e7061706572746561706f742e636f6d"
-  },
-  {
-   "server": "grovewillow.velvetwindow.cc",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c9467726f766577696c6c6f772e76656c76657477696e646f772e6363"
-  },
-  {
    "server": "hamishe.hastim.co.uk",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
@@ -602,11 +592,6 @@
   },
   {
    "server": "mohsen.helps.help",
-   "port": 8443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "mohsen2.miosen.cyou",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
@@ -786,6 +771,11 @@
    "secret": "dd104462821349bd7ac519130220c25d09"
   },
   {
+   "server": "pulse.driftquill.click",
+   "port": 8443,
+   "secret": "7ssKhl_IrYZyGFd8OFurqMtkcml2ZS5nb29nbGUuY29t"
+  },
+  {
    "server": "puot.mozitop.co.uk",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -829,6 +819,11 @@
    "server": "rebous.info.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "redflag.cc.tspu.top",
+   "port": 443,
+   "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
   },
   {
    "server": "reed.paperteapot.com",
@@ -879,11 +874,6 @@
    "server": "russia.knox-proxy.world",
    "port": 4515,
    "secret": "eee9a4f23b1d768c04a8d7f39120ca5b6e626973636f7474692e79656b74616e65742e636f6d"
-  },
-  {
-   "server": "sadaservers.online",
-   "port": 443,
-   "secret": "b7aa78e40b75b7ee4c93f19671de5d93"
   },
   {
    "server": "sage.paperteapot.com",
@@ -961,11 +951,6 @@
    "secret": "ee24b61556a3ec49bc0c7a5a7e8525702873746f7261676578782e7370616365"
   },
   {
-   "server": "sub-deal-market.duckdns.org",
-   "port": 25687,
-   "secret": "ee4405ebc4cbec1ccdd5c207392566c39d3632386532316d2e666931322e6831636c6179642e636c69636b"
-  },
-  {
    "server": "support.infinityhalo.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -974,11 +959,6 @@
    "server": "surf.suslik-cloud.com",
    "port": 443,
    "secret": "eed7f61466f824eafe116a533553e01bca737572662e7375736c696b2d636c6f75642e636f6d"
-  },
-  {
-   "server": "t1.lava-pro.ru",
-   "port": 443,
-   "secret": "7u6KFGBDiXosyHifmCJ_Oud0MS5sYXZhLXByby5ydQ"
   },
   {
    "server": "tare.shambelile.co.uk",
@@ -1006,11 +986,6 @@
    "secret": "ee2d1bb45f31056d1063563fc6e38e5a1064726976652e676f6f676c652e636f6d"
   },
   {
-   "server": "tg7.lava-pro.ru",
-   "port": 443,
-   "secret": "7tOYfutOqLLbE66tLNVhxrV0ZzcubGF2YS1wcm8ucnU"
-  },
-  {
    "server": "this-is.fastnet-vpn.xyz",
    "port": 4443,
    "secret": "ee466f3ef394f7c682a47b604deda898ea746869732d69732e666173746e65742d76706e2e78797a"
@@ -1019,11 +994,6 @@
    "server": "Tond.strobox.info",
    "port": 443,
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
-  },
-  {
-   "server": "trial3.proxytale.lol",
-   "port": 443,
-   "secret": "ee70bb8fb64b1557bc8c2a93606902d7e07472616e73706f727432342e7275"
   },
   {
    "server": "ultraproxy.shop",
@@ -1079,11 +1049,6 @@
    "server": "violetvalley.velvetwindow.cc",
    "port": 443,
    "secret": "eed09fb30e9ba945e3eb272875413c8c9476696f6c657476616c6c65792e76656c76657477696e646f772e6363"
-  },
-  {
-   "server": "wbs.regmail.org",
-   "port": 443,
-   "secret": "ee5610dcb9c93a1c5dd38d965b0462ad2c7762732e7265676d61696c2e6f7267"
   },
   {
    "server": "willowoak.paperteapot.com",
@@ -1146,5 +1111,5 @@
    "secret": "ee3af44f54fb6bb24e664d38ffb1a781197a656e6974682e6c616e7465726e6d6f73732e746f70"
   }
  ],
- "count": 229
+ "count": 222
 }
