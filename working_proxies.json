@@ -4,55 +4,79 @@
    "server": "145.79.7.181",
    "port": 8443,
    "secret": "dd7fd89aa5690699c1375b20a11b6b75ba",
-   "ping": 80
+   "ping": 73
   },
   {
    "server": "94.184.39.151",
    "port": 443,
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 147
-  },
-  {
-   "server": "199.246.127.144",
-   "port": 443,
-   "secret": "0b0205af4ea1511058c799a11f75287b",
-   "ping": 149
+   "ping": 146
   },
   {
    "server": "94.184.39.150",
    "port": 443,
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 153
+   "ping": 148
   },
   {
-   "server": "5.222.43.76",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 170
-  },
-  {
-   "server": "5.222.31.158",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 171
-  },
-  {
-   "server": "65.109.11.103",
+   "server": "199.246.127.144",
    "port": 443,
-   "secret": "dda67cd6add6276704167526bdea169979",
-   "ping": 173
+   "secret": "0b0205af4ea1511058c799a11f75287b",
+   "ping": 159
   },
   {
-   "server": "5.222.28.84",
+   "server": "mt.add.vg",
+   "port": 443,
+   "secret": "94556c07f32d7b515d1340dc9abc394c",
+   "ping": 168
+  },
+  {
+   "server": "5.222.20.63",
    "port": 8443,
    "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 177
+   "ping": 172
   },
   {
    "server": "5.222.20.186",
    "port": 8443,
    "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 179
+   "ping": 173
+  },
+  {
+   "server": "5.222.43.76",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 174
+  },
+  {
+   "server": "65.109.11.103",
+   "port": 443,
+   "secret": "dda67cd6add6276704167526bdea169979",
+   "ping": 174
+  },
+  {
+   "server": "ws24.ir.sam-pars.ir.hamann-motorsports.ir.ip-market.ir.norden-co.com.misaghtalayieh.ir.tiwall.io.saatchi.space",
+   "port": 443,
+   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+   "ping": 180
+  },
+  {
+   "server": "5.222.28.84",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 187
+  },
+  {
+   "server": "tazenafas.dingi3.co.uk",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 187
+  },
+  {
+   "server": "bo0ji.co.uk.",
+   "port": 443,
+   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+   "ping": 190
   },
   {
    "server": "fast.strobox.info",
@@ -61,72 +85,36 @@
    "ping": 190
   },
   {
-   "server": "ws24.ir.sam-pars.ir.hamann-motorsports.ir.ip-market.ir.norden-co.com.misaghtalayieh.ir.tiwall.io.saatchi.space",
-   "port": 443,
-   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 195
+   "server": "fandogh.co.uk",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 199
   },
   {
    "server": "Jacob-Elordi.Serial-seriesIron.Fist-Soft.speedtest-Soft.name.Original.Sub.S07-BluRay.saatchi.space",
    "port": 443,
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 204
+   "ping": 205
   },
   {
    "server": "Tond.strobox.info",
    "port": 443,
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 208
-  },
-  {
-   "server": "bo0ji.co.uk.",
-   "port": 443,
-   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 209
-  },
-  {
-   "server": "5.222.20.63",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 212
-  },
-  {
-   "server": "tazenafas.dingi3.co.uk",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 248
-  },
-  {
-   "server": "jadaid.pspro9.co.uk",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 260
-  },
-  {
-   "server": "fandogh.co.uk",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 263
-  },
-  {
-   "server": "ram7.co.uk",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 274
-  },
-  {
-   "server": "mt.add.vg",
-   "port": 443,
-   "secret": "94556c07f32d7b515d1340dc9abc394c",
-   "ping": 433
+   "ping": 304
   },
   {
    "server": "vasalshim.mamadgoli.co.uk",
    "port": 4455,
    "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 440
+   "ping": 327
+  },
+  {
+   "server": "ram7.co.uk",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 340
   }
  ],
- "count": 21,
- "checked": 228
+ "count": 19,
+ "checked": 222
 }

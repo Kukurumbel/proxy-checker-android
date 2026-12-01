@@ -196,6 +196,11 @@
    "secret": "7sHPeH8ntlRMSvfmHo5SAId3ZWIuYmFsZS5haQ=="
   },
   {
+   "server": "bastani.mikham.co.uk",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "benze-benz.ir.osahflahyev.info.",
    "port": 7443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -264,6 +269,11 @@
    "server": "cedarfig.velvetwindow.cc",
    "port": 443,
    "secret": "eed09fb30e9ba945e3eb272875413c8c9463656461726669672e76656c76657477696e646f772e6363"
+  },
+  {
+   "server": "chai.mikham.co.uk",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
    "server": "citrus.paperteapot.com",
@@ -471,11 +481,6 @@
    "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
   },
   {
-   "server": "hello.every.one.hashtagtori.info",
-   "port": 7443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "hex.telehelp.top",
    "port": 443,
    "secret": "eeac244c6bafa9d8cc1385ff1b816adb7964726976652e676f6f676c652e636f6d"
@@ -504,16 +509,6 @@
    "server": "info.sibasiba.space",
    "port": 443,
    "secret": "7rMwK4zm8Y5eXzI2Dh1wpP9pbmZvLnNpYmFzaWJhLnNwYWNl"
-  },
-  {
-   "server": "ir-countdown.lewisj.co.uk",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMjdCQ"
-  },
-  {
-   "server": "ir-immortals.sponsorafuture.co.uk",
-   "port": 443,
-   "secret": "EERighJJvXrFGRMCIMjdCQ"
   },
   {
    "server": "ir.closcloud.co.uk",
@@ -599,6 +594,11 @@
    "server": "max.kimt.click",
    "port": 443,
    "secret": "ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b"
+  },
+  {
+   "server": "Mci.herze.ir.abbbbaaai.info.",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
    "server": "mint.paperteapot.com",
@@ -716,24 +716,9 @@
    "secret": "eed09fb30e9ba945e3eb272875413c8c946f7474657263656461722e76656c76657477696e646f772e6363"
   },
   {
-   "server": "pebble.paperteapot.com",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c94706562626c652e7061706572746561706f742e636f6d"
-  },
-  {
-   "server": "pebble.velvetwindow.cc",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c94706562626c652e76656c76657477696e646f772e6363"
-  },
-  {
    "server": "pesar.nanaz.co.uk",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "Ping-khub.ir.osahflahyev.info.",
-   "port": 7443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
    "server": "pishi.nanaz.co.uk",
@@ -834,11 +819,6 @@
    "server": "reed.velvetwindow.cc",
    "port": 443,
    "secret": "eed09fb30e9ba945e3eb272875413c8c94726565642e76656c76657477696e646f772e6363"
-  },
-  {
-   "server": "reference.zerooners.com",
-   "port": 300,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCWFydmFuY2xvdWQuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
   },
   {
    "server": "rimika57.sorrelbay.xyz",
@@ -971,11 +951,6 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "surf.suslik-cloud.com",
-   "port": 443,
-   "secret": "eed7f61466f824eafe116a533553e01bca737572662e7375736c696b2d636c6f75642e636f6d"
-  },
-  {
    "server": "surge.proxylite.tech",
    "port": 443,
    "secret": "7qIJcFetgp2gApkkN8oFR-JzdXJnZS5wcm94eWxpdGUudGVjaA"
@@ -1101,11 +1076,6 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "www.artzxcb1000.info.",
-   "port": 7443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "www.tgda.best",
    "port": 443,
    "secret": "ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374"
@@ -1141,5 +1111,5 @@
    "secret": "ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b"
   }
  ],
- "count": 228
+ "count": 222
 }
