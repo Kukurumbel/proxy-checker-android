@@ -31,11 +31,6 @@
    "secret": "7gAAAAAAAAAAAAAAAAAAAAA="
   },
   {
-   "server": "167.233.190.213",
-   "port": 443,
-   "secret": "3fO4yeP-XRW4oz44NQ7CGC0"
-  },
-  {
    "server": "168.119.142.41",
    "port": 443,
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
@@ -84,6 +79,11 @@
    "server": "3etare.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "46.224.111.156",
+   "port": 443,
+   "secret": "3TwTmGAQeGOBC-hNCqTgj2k"
   },
   {
    "server": "5.222.12.116",
@@ -196,9 +196,9 @@
    "secret": "8O6wvZrcT9SpOZTuOyohaw"
   },
   {
-   "server": "65.109.249.87",
+   "server": "65.109.98.213",
    "port": 443,
-   "secret": "EERighJJvXrFGRMCIMjdCQ"
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
    "server": "65.21.227.204",
@@ -209,16 +209,6 @@
    "server": "65.21.227.250",
    "port": 443,
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
-  },
-  {
-   "server": "78-46-201-45.sslip.io",
-   "port": 443,
-   "secret": "a67cd6add6276704167526bdea169979"
-  },
-  {
-   "server": "79.137.196.223",
-   "port": 6443,
-   "secret": "eeee121e233e90f2720d1154f701937cc5b67777772e636c6f7564666c6172652e636f6d"
   },
   {
    "server": "83.243.86.143",
@@ -232,6 +222,11 @@
   },
   {
    "server": "83.243.86.244",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "83.243.86.86",
    "port": 7443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
@@ -491,16 +486,6 @@
    "secret": "eed09fb30e9ba945e3eb272875413c8c94636f6d65742e76656c76657477696e646f772e6363"
   },
   {
-   "server": "cove.paperteapot.com",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c94636f76652e7061706572746561706f742e636f6d"
-  },
-  {
-   "server": "cove.velvetwindow.cc",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c94636f76652e76656c76657477696e646f772e6363"
-  },
-  {
    "server": "crystalsierra.paperteapot.com",
    "port": 443,
    "secret": "eed09fb30e9ba945e3eb272875413c8c946372797374616c7369657272612e7061706572746561706f742e636f6d"
@@ -514,11 +499,6 @@
    "server": "darya.saheledarya.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "dashi.estabonita.co.uk",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
    "server": "dl.linux-orgcv.co.uk",
@@ -706,16 +686,6 @@
    "secret": "eeaa3dafa086fdedb3ba008f1d59a24f7a6d61782e7275"
   },
   {
-   "server": "marble.paperteapot.com",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c946d6172626c652e7061706572746561706f742e636f6d"
-  },
-  {
-   "server": "marble.velvetwindow.cc",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c946d6172626c652e76656c76657477696e646f772e6363"
-  },
-  {
    "server": "matrixxx.vip",
    "port": 443,
    "secret": "eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970"
@@ -746,11 +716,6 @@
    "secret": "ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b"
   },
   {
-   "server": "mt-sw.alex-photo-notes.pl",
-   "port": 443,
-   "secret": "eeee677bf5d2356b3744e1208cc35d70887777772e676f6f676c652e636f6d"
-  },
-  {
    "server": "mt.add.vg",
    "port": 443,
    "secret": "94556c07f32d7b515d1340dc9abc394c"
@@ -774,11 +739,6 @@
    "server": "nectar.velvetwindow.cc",
    "port": 443,
    "secret": "eed09fb30e9ba945e3eb272875413c8c946e65637461722e76656c76657477696e646f772e6363"
-  },
-  {
-   "server": "neon.tealbriar.xyz",
-   "port": 8443,
-   "secret": "ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275"
   },
   {
    "server": "nocloudnew.co.uk.",
@@ -859,6 +819,11 @@
    "server": "ram7.co.uk",
    "port": 4455,
    "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "server": "reborn.rebirthconnect.com",
+   "port": 443,
+   "secret": "eeabb5c5430f2510e43863f9b6284f97b37265626f726e2e72656269727468636f6e6e6563742e636f6d"
   },
   {
    "server": "rebous.info.",
@@ -1021,29 +986,19 @@
    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
   },
   {
+   "server": "unlimited.maxvpn.me",
+   "port": 443,
+   "secret": "eee613e5ad5a715b314a795b63ef63c0467777772e6d6963726f736f66742e636f6d"
+  },
+  {
    "server": "uplink.techlibrary.ink",
    "port": 4501,
    "secret": "ee17e6d4e0d143817328e4341210e9bb3a636c6f7564666c6172652e636f6d"
   },
   {
-   "server": "valenki.kemerovo.online",
-   "port": 443,
-   "secret": "eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65"
-  },
-  {
    "server": "ving.mozitop.co.uk",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "willowoak.paperteapot.com",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c9477696c6c6f776f616b2e7061706572746561706f742e636f6d"
-  },
-  {
-   "server": "willowoak.velvetwindow.cc",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c9477696c6c6f776f616b2e76656c76657477696e646f772e6363"
   },
   {
    "server": "win.sosproxy.space",
@@ -1101,5 +1056,5 @@
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
   }
  ],
- "count": 220
+ "count": 211
 }
