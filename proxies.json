@@ -36,6 +36,16 @@
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
+   "server": "176.65.135.69",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
+   "server": "194.120.230.106",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
    "server": "194.120.230.120",
    "port": 443,
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
@@ -171,16 +181,6 @@
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
-   "server": "65.109.249.192",
-   "port": 443,
-   "secret": "8O6wvZrcT9SpOZTuOyohaw"
-  },
-  {
-   "server": "65.109.98.213",
-   "port": 443,
-   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
-  },
-  {
    "server": "65.21.227.204",
    "port": 443,
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
@@ -209,6 +209,16 @@
    "server": "83.243.86.244",
    "port": 7443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "85.133.196.10",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "85.133.196.11",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
    "server": "85.133.219.11",
@@ -266,6 +276,11 @@
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
+   "server": "91.107.172.243",
+   "port": 8443,
+   "secret": "dd79e344818749bd7ac519130220c25d09"
+  },
+  {
    "server": "91.107.179.170",
    "port": 8443,
    "secret": "104462821249bd7ac519130220c8dd09"
@@ -274,6 +289,11 @@
    "server": "91.107.179.170",
    "port": 8443,
    "secret": "104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09"
+  },
+  {
+   "server": "91.107.182.41",
+   "port": 8443,
+   "secret": "dd79e344818749bd7ac519130220c25d09"
   },
   {
    "server": "91.98.97.225",
@@ -291,9 +311,19 @@
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
   },
   {
+   "server": "94.249.148.56",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "95.217.193.223",
    "port": 443,
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
+   "server": "api.hoodfarm.io",
+   "port": 8443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
    "server": "as.mkim.click",
@@ -501,16 +531,6 @@
    "secret": "eea767a7821af88983492880c0752e434264726976652e676f6f676c652e636f6d"
   },
   {
-   "server": "fig.paperteapot.com",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c946669672e7061706572746561706f742e636f6d"
-  },
-  {
-   "server": "fig.velvetwindow.cc",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c946669672e76656c76657477696e646f772e6363"
-  },
-  {
    "server": "fox.paperteapot.com",
    "port": 443,
    "secret": "eed09fb30e9ba945e3eb272875413c8c94666f782e7061706572746561706f742e636f6d"
@@ -584,16 +604,6 @@
    "server": "im.dumaniltd.co.uk",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "indigo.paperteapot.com",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c94696e6469676f2e7061706572746561706f742e636f6d"
-  },
-  {
-   "server": "indigo.velvetwindow.cc",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c94696e6469676f2e76656c76657477696e646f772e6363"
   },
   {
    "server": "iphone.sincevidaokthen.co.uk",
@@ -766,9 +776,9 @@
    "secret": "eed09fb30e9ba945e3eb272875413c8c946f726269742e76656c76657477696e646f772e6363"
   },
   {
-   "server": "pesar.nanaz.co.uk",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
+   "server": "pk1.kobonatak.com",
+   "port": 443,
+   "secret": "7ohDCesPcfxPjM3C-pzVFUtwazEua29ib25hdGFrLmNvbQ"
   },
   {
    "server": "predator-artist.top",
@@ -1056,5 +1066,5 @@
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
   }
  ],
- "count": 211
+ "count": 213
 }
