@@ -1,6 +1,16 @@
 {
  "proxies": [
   {
+   "server": "103.161.35.56",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
+   "server": "135.126.63.100",
+   "port": 443,
+   "secret": "ee7f777ec3324d27248947a8792c016690706574726f766963682e7275"
+  },
+  {
    "server": "135.181.74.183",
    "port": 443,
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
@@ -291,6 +301,16 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
+   "server": "85.133.219.23",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "85.133.219.24",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "91.107.140.144",
    "port": 443,
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
@@ -356,11 +376,6 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "95.217.193.223",
-   "port": 443,
-   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
-  },
-  {
    "server": "api.hoodfarm.io",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -391,11 +406,6 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "bia.hastim.co.uk",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "bimeh.my-moon.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -414,6 +424,11 @@
    "server": "ccc.horizon555.co.uk",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "cdn.turboass.live",
+   "port": 443,
+   "secret": "7lERb0AYorPfyb2ihsUq_p9lZGdlLnR1cmJvYXNzLmxpdmU"
   },
   {
    "server": "cdnbarrel.org",
@@ -561,6 +576,11 @@
    "secret": "eed09fb30e9ba945e3eb272875413c8c94666f782e76656c76657477696e646f772e6363"
   },
   {
+   "server": "free-vpn-maxvpn.maxvpn.me",
+   "port": 2053,
+   "secret": "eee613e5ad5a715b314a795b63ef63c0467777772e676f6f676c652e636f6d"
+  },
+  {
    "server": "free1.gram.blog",
    "port": 443,
    "secret": "eeeb46ebb806e03733786c662fdb27dac062726f777365722e79616e6465782e7275"
@@ -576,16 +596,6 @@
    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
   },
   {
-   "server": "glademarble.paperteapot.com",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c94676c6164656d6172626c652e7061706572746561706f742e636f6d"
-  },
-  {
-   "server": "glademarble.velvetwindow.cc",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c94676c6164656d6172626c652e76656c76657477696e646f772e6363"
-  },
-  {
    "server": "gram.blog",
    "port": 853,
    "secret": "ee695c0e4188358e4ebb6d7a489185f6a96d742e6772616d2e796f75"
@@ -594,11 +604,6 @@
    "server": "gram.prxtg.top",
    "port": 443,
    "secret": "eeabde1be2accd3413ec8e8a0fa256287f64726976652e676f6f676c652e636f6d"
-  },
-  {
-   "server": "hamishe.hastim.co.uk",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
    "server": "Hel-hi.co.uk.",
@@ -809,11 +814,6 @@
    "server": "proxy.nizya.club",
    "port": 443,
    "secret": "ee05cf8e164f926f4a664b2404d276a1d670726f78792e6e697a79612e636c7562"
-  },
-  {
-   "server": "pspro9.co.uk",
-   "port": 443,
-   "secret": "dd104462821349bd7ac519130220c25d09"
   },
   {
    "server": "pulse.driftquill.click",
@@ -1031,16 +1031,6 @@
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
   },
   {
-   "server": "www.afusbansdkfi.info.",
-   "port": 7443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "www.aoshachsyah.info.",
-   "port": 7443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "www.artzxcb1000.info.",
    "port": 7443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -1054,11 +1044,6 @@
    "server": "www.zone51.online",
    "port": 443,
    "secret": "eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65"
-  },
-  {
-   "server": "www.zone51.website",
-   "port": 443,
-   "secret": "ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465"
   },
   {
    "server": "xenon.foriran.co.uk",
@@ -1081,5 +1066,5 @@
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
   }
  ],
- "count": 216
+ "count": 213
 }
