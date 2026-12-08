@@ -251,6 +251,11 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
+   "server": "85.133.219.30",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "91.107.147.172",
    "port": 8443,
    "secret": "104462821249bd7ac519130220c8dd09"
@@ -301,9 +306,9 @@
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
   },
   {
-   "server": "94.249.148.25",
-   "port": 7443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+   "server": "94.237.5.204",
+   "port": 443,
+   "secret": "eee52cb5da0aa1b455398ca3d22b2bd07573332e616d617a6f6e6177732e636f6d"
   },
   {
    "server": "94.249.148.56",
@@ -334,16 +339,6 @@
    "server": "aseman.lunavane.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "aurora.paperteapot.com",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c946175726f72612e7061706572746561706f742e636f6d"
-  },
-  {
-   "server": "aurora.velvetwindow.cc",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c946175726f72612e76656c76657477696e646f772e6363"
   },
   {
    "server": "bastani.mikham.co.uk",
@@ -424,26 +419,6 @@
    "server": "chai.mikham.co.uk",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "citrus.paperteapot.com",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c946369747275732e7061706572746561706f742e636f6d"
-  },
-  {
-   "server": "citrus.velvetwindow.cc",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c946369747275732e76656c76657477696e646f772e6363"
-  },
-  {
-   "server": "comet.paperteapot.com",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c94636f6d65742e7061706572746561706f742e636f6d"
-  },
-  {
-   "server": "comet.velvetwindow.cc",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c94636f6d65742e76656c76657477696e646f772e6363"
   },
   {
    "server": "crystalsierra.paperteapot.com",
@@ -631,11 +606,6 @@
    "secret": "ee85e36b1fea9add1b2b9de8996259df0f662d70312d733031352d3934356139666164653832312d3162623736356263333438612e6c6f6b3161746f6d692e70722e6465616d70726f2e7077"
   },
   {
-   "server": "m.lumenpost.top",
-   "port": 443,
-   "secret": "eeadb7cfebd78712e71db745c9da7281b16d2e6c756d656e706f73742e746f70"
-  },
-  {
    "server": "m2.badwwiwn.win",
    "port": 443,
    "secret": "eed2331bea788cb6fbec8a0e0fe4b17c80706574726f766963682e7275"
@@ -801,9 +771,9 @@
    "secret": "fdd43249ee326ee78fc3d8e8fdb1f2e7"
   },
   {
-   "server": "ruby.driftquill.click",
+   "server": "ru-download.antenna-mzt.live",
    "port": 443,
-   "secret": "ee2b6eb790d613a1725557ce33b9a87b30786170692e6f7a6f6e2e7275"
+   "secret": "eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665"
   },
   {
    "server": "Rudmoain.co.uk.",
@@ -829,11 +799,6 @@
    "server": "sersinn.info",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "shahi.shambelile.co.uk",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
    "server": "shared2.ddproxy.xyz",
@@ -874,11 +839,6 @@
    "server": "support.infinityhalo.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "tare.shambelile.co.uk",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
    "server": "tazenafas.dingi3.co.uk",
@@ -956,6 +916,16 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
+   "server": "www.hamrahe-man.ir-gq.sts.com.azeqagk-mjfaa.info.",
+   "port": 88,
+   "secret": "ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d"
+  },
+  {
+   "server": "www.hamrahe-man.ir-gq.sts.com.azeqagk-mjfaa.info.",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "www.tgda.best",
    "port": 443,
    "secret": "ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374"
@@ -971,5 +941,5 @@
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
   }
  ],
- "count": 194
+ "count": 188
 }

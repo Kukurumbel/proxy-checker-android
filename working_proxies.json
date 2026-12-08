@@ -4,99 +4,105 @@
    "server": "145.79.7.181",
    "port": 8443,
    "secret": "dd7fd89aa5690699c1375b20a11b6b75ba",
-   "ping": 19
-  },
-  {
-   "server": "199.246.127.144",
-   "port": 443,
-   "secret": "0b0205af4ea1511058c799a11f75287b",
-   "ping": 98
-  },
-  {
-   "server": "Samecore.sincevidaokthen.co.uk",
-   "port": 443,
-   "secret": "ca2a359591ad2004613c455c1f4d8d90",
-   "ping": 100
-  },
-  {
-   "server": "Melli.sincevidaokthen.co.uk",
-   "port": 8443,
-   "secret": "838619267a919dacbdef5e65f34a1043",
-   "ping": 105
-  },
-  {
-   "server": "roto.sincevidaokthen.co.uk",
-   "port": 443,
-   "secret": "fdd43249ee326ee78fc3d8e8fdb1f2e7",
-   "ping": 106
-  },
-  {
-   "server": "pr.sincevidaokthen.co.uk",
-   "port": 443,
-   "secret": "ede6397df0e9f9e084513bc792cc4250",
-   "ping": 115
-  },
-  {
-   "server": "broxy.saatchi.space",
-   "port": 443,
-   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 130
-  },
-  {
-   "server": "bo0ji.co.uk.",
-   "port": 443,
-   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 132
-  },
-  {
-   "server": "iphone.sincevidaokthen.co.uk",
-   "port": 443,
-   "secret": "6fad7a2d1f258d09a776c9242ff16872",
-   "ping": 138
-  },
-  {
-   "server": "jadaid.pspro9.co.uk",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 139
-  },
-  {
-   "server": "hide.sincevidaokthen.co.uk",
-   "port": 443,
-   "secret": "15b83ef5e77d275f178d060abf6abeca",
-   "ping": 156
-  },
-  {
-   "server": "tazenafas.dingi3.co.uk",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 212
-  },
-  {
-   "server": "my.1py.ir",
-   "port": 443,
-   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 273
+   "ping": 71
   },
   {
    "server": "hide.novcae.co.uk",
    "port": 8443,
    "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 278
+   "ping": 103
+  },
+  {
+   "server": "Melli.sincevidaokthen.co.uk",
+   "port": 8443,
+   "secret": "838619267a919dacbdef5e65f34a1043",
+   "ping": 169
+  },
+  {
+   "server": "broxy.saatchi.space",
+   "port": 443,
+   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+   "ping": 197
+  },
+  {
+   "server": "199.246.127.144",
+   "port": 443,
+   "secret": "0b0205af4ea1511058c799a11f75287b",
+   "ping": 199
+  },
+  {
+   "server": "hide.sincevidaokthen.co.uk",
+   "port": 443,
+   "secret": "15b83ef5e77d275f178d060abf6abeca",
+   "ping": 208
+  },
+  {
+   "server": "iphone.sincevidaokthen.co.uk",
+   "port": 443,
+   "secret": "6fad7a2d1f258d09a776c9242ff16872",
+   "ping": 212
+  },
+  {
+   "server": "jadaid.pspro9.co.uk",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 242
+  },
+  {
+   "server": "roto.sincevidaokthen.co.uk",
+   "port": 443,
+   "secret": "fdd43249ee326ee78fc3d8e8fdb1f2e7",
+   "ping": 304
+  },
+  {
+   "server": "pr.sincevidaokthen.co.uk",
+   "port": 443,
+   "secret": "ede6397df0e9f9e084513bc792cc4250",
+   "ping": 314
+  },
+  {
+   "server": "Samecore.sincevidaokthen.co.uk",
+   "port": 443,
+   "secret": "ca2a359591ad2004613c455c1f4d8d90",
+   "ping": 328
+  },
+  {
+   "server": "bo0ji.co.uk.",
+   "port": 443,
+   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+   "ping": 348
   },
   {
    "server": "you.1py.ir",
    "port": 443,
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 304
+   "ping": 390
+  },
+  {
+   "server": "my.1py.ir",
+   "port": 443,
+   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+   "ping": 395
   },
   {
    "server": "fandogh.co.uk",
    "port": 4455,
    "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 1251
+   "ping": 418
+  },
+  {
+   "server": "ram7.co.uk",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 550
+  },
+  {
+   "server": "tazenafas.dingi3.co.uk",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 600
   }
  ],
- "count": 16,
- "checked": 194
+ "count": 17,
+ "checked": 188
 }
