@@ -6,6 +6,11 @@
    "secret": "ee7f777ec3324d27248947a8792c016690706574726f766963682e7275"
   },
   {
+   "server": "135.181.74.183",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
    "server": "145.79.7.181",
    "port": 8443,
    "secret": "dd7fd89aa5690699c1375b20a11b6b75ba"
@@ -16,9 +21,19 @@
    "secret": "3WnC67mHdpigPII8f31lFVQ"
   },
   {
+   "server": "167.233.184.2",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  },
+  {
    "server": "167.233.184.82",
    "port": 8585,
    "secret": "7gAAAAAAAAAAAAAAAAAAAAA="
+  },
+  {
+   "server": "176.65.135.69",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
    "server": "199.246.127.144",
@@ -29,6 +44,11 @@
    "server": "206.71.148.145",
    "port": 8080,
    "secret": "dd09e86700aba0450acc96986f743aedc8"
+  },
+  {
+   "server": "217.60.252.225",
+   "port": 443,
+   "secret": "dddf3b8a760a51f2fd7c24f8a2fc26327f"
   },
   {
    "server": "37.27.244.185",
@@ -91,22 +111,7 @@
    "secret": "dd104462821249bd7ac519130220c25d09"
   },
   {
-   "server": "5.222.48.88",
-   "port": 7443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "5.222.54.117",
-   "port": 7443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "5.222.56.64",
-   "port": 7443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "5.222.59.71",
    "port": 7443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
@@ -129,6 +134,11 @@
    "server": "62.238.103.29",
    "port": 443,
    "secret": "dd104462821249bd7ac519130220c8dd09"
+  },
+  {
+   "server": "65.108.123.76",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
    "server": "65.109.11.103",
@@ -256,6 +266,16 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
+   "server": "85.133.219.31",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "85.133.219.32",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "91.107.147.172",
    "port": 8443,
    "secret": "104462821249bd7ac519130220c8dd09"
@@ -341,11 +361,6 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "bastani.mikham.co.uk",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "bimeh.my-moon.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -416,11 +431,6 @@
    "secret": "ee1fb41676342ac3d3d3435e63f9d09b35686f66662e7275"
   },
   {
-   "server": "chai.mikham.co.uk",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "crystalsierra.paperteapot.com",
    "port": 443,
    "secret": "eed09fb30e9ba945e3eb272875413c8c946372797374616c7369657272612e7061706572746561706f742e636f6d"
@@ -481,16 +491,6 @@
    "secret": "eea767a7821af88983492880c0752e434264726976652e676f6f676c652e636f6d"
   },
   {
-   "server": "fox.paperteapot.com",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c94666f782e7061706572746561706f742e636f6d"
-  },
-  {
-   "server": "fox.velvetwindow.cc",
-   "port": 443,
-   "secret": "eed09fb30e9ba945e3eb272875413c8c94666f782e76656c76657477696e646f772e6363"
-  },
-  {
    "server": "free-vpn-maxvpn.maxvpn.me",
    "port": 2053,
    "secret": "eee613e5ad5a715b314a795b63ef63c0467777772e676f6f676c652e636f6d"
@@ -509,6 +509,11 @@
    "server": "freeconnect.lol",
    "port": 443,
    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
+  },
+  {
+   "server": "gram.blog",
+   "port": 443,
+   "secret": "ee695c0e4188358e4ebb6d7a489185f6a9636f7665722e73616665686973746f72792e636c6f7564"
   },
   {
    "server": "gram.blog",
@@ -561,24 +566,9 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "ir.gta.cx",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMjdCQ"
-  },
-  {
-   "server": "ir.tovel.cl",
-   "port": 443,
-   "secret": "EERighJJvXrFGRMCIMjdCQ"
-  },
-  {
    "server": "irl.firemedia.digital",
    "port": 443,
    "secret": "eeadd144b0531c1a9f5947e3cb29dc4fd569726c2e666972656d656469612e6469676974616c"
-  },
-  {
-   "server": "irn.gta.cx",
-   "port": 443,
-   "secret": "EERighJJvXrFGRMCIMjdCQ"
   },
   {
    "server": "Jacob-Elordi.Serial-seriesIron.Fist-Soft.speedtest-Soft.name.Original.Sub.S07-BluRay.saatchi.space",
@@ -644,6 +634,11 @@
    "server": "mt.wexproxy.com",
    "port": 8443,
    "secret": "7kJv1rlqqtc0CbrNK0ZTvkdjbG91ZGZsYXJlLmNvbQ"
+  },
+  {
+   "server": "mtproxygram.lol",
+   "port": 443,
+   "secret": "ee608f40eb7d1aad1fbc6405c5ed266961636f7665722e6772616d7061792e696f"
   },
   {
    "server": "mtproxygram.lol",
@@ -746,11 +741,6 @@
    "secret": "eeabb5c5430f2510e43863f9b6284f97b37265626f726e2e72656269727468636f6e6e6563742e636f6d"
   },
   {
-   "server": "rebous.info.",
-   "port": 8443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "redflag.yazaebalsyadelatproxy.cc",
    "port": 443,
    "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
@@ -796,11 +786,6 @@
    "secret": "ca2a359591ad2004613c455c1f4d8d90"
   },
   {
-   "server": "sersinn.info",
-   "port": 8443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "shared2.ddproxy.xyz",
    "port": 443,
    "secret": "7t3d3d3d3d3d3d3d3d3d3d1tLmJlYm9vLnJ1"
@@ -833,6 +818,11 @@
   {
    "server": "status.munfa.ir.",
    "port": 443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "Strait-of-Hormuz.ir.bcsadwtgd.info.",
+   "port": 7443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
@@ -936,10 +926,15 @@
    "secret": "eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65"
   },
   {
+   "server": "Yaghoub.Leys.Safari.ir.igakwvwa.info.",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "you.1py.ir",
    "port": 443,
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
   }
  ],
- "count": 188
+ "count": 187
 }
