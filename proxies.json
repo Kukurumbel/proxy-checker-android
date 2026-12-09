@@ -1,6 +1,11 @@
 {
  "proxies": [
   {
+   "server": "103.161.35.56",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
    "server": "135.126.63.100",
    "port": 443,
    "secret": "ee7f777ec3324d27248947a8792c016690706574726f766963682e7275"
@@ -9,11 +14,6 @@
    "server": "135.181.74.183",
    "port": 443,
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
-  },
-  {
-   "server": "145.79.7.181",
-   "port": 8443,
-   "secret": "dd7fd89aa5690699c1375b20a11b6b75ba"
   },
   {
    "server": "152.237.230.106",
@@ -56,14 +56,14 @@
    "secret": "dd104462821249bd7ac519130220c25d09"
   },
   {
+   "server": "194.120.230.120",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
    "server": "199.246.127.144",
    "port": 443,
    "secret": "0b0205af4ea1511058c799a11f75287b"
-  },
-  {
-   "server": "206.71.148.145",
-   "port": 8080,
-   "secret": "dd09e86700aba0450acc96986f743aedc8"
   },
   {
    "server": "217.60.252.225",
@@ -121,11 +121,6 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "5.222.54.117",
-   "port": 7443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "5.222.73.79",
    "port": 7443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -147,6 +142,16 @@
   },
   {
    "server": "65.108.123.76",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
+   "server": "65.109.106.132",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
+   "server": "65.109.106.179",
    "port": 443,
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
@@ -331,16 +336,6 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "94.184.39.150",
-   "port": 443,
-   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
-  },
-  {
-   "server": "94.184.39.151",
-   "port": 443,
-   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
-  },
-  {
    "server": "94.184.39.172",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
@@ -414,21 +409,6 @@
    "server": "cdncove.com",
    "port": 443,
    "secret": "eea9bf6807ab1fccfb24817bcb05189bf3686f66662e7275"
-  },
-  {
-   "server": "cdncrest.org",
-   "port": 443,
-   "secret": "eef552bc71f558e74dcdd4300a950b493c686f66662e7275"
-  },
-  {
-   "server": "cdnlagoon.com",
-   "port": 443,
-   "secret": "ee60ebbcabdb276d7f300c633af3ae2449686f66662e7275"
-  },
-  {
-   "server": "cdnmarina.com",
-   "port": 443,
-   "secret": "ee1cb0e93889a416870dfa31b58f59f4bd686f66662e7275"
   },
   {
    "server": "cdnpulse.org",
@@ -731,6 +711,16 @@
    "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
   },
   {
+   "server": "REDFLAG.yaZAEBALSYAdelatproxy.co.uk",
+   "port": 443,
+   "secret": "ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343"
+  },
+  {
+   "server": "REDFLAG.yaZAEBALSYAdelatproxy.com",
+   "port": 443,
+   "secret": "ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343"
+  },
+  {
    "server": "rose.paperteapot.com",
    "port": 443,
    "secret": "eed09fb30e9ba945e3eb272875413c8c94726f73652e7061706572746561706f742e636f6d"
@@ -831,6 +821,16 @@
    "secret": "ee91c2a0aabb2de7154e28b743607b92b074672e64616e766f726b2e7375"
   },
   {
+   "server": "tg5.vpncontrol.online",
+   "port": 8443,
+   "secret": "eea4df12544d6f295e7e29dfbe6383edb673332e616d617a6f6e6177732e636f6d"
+  },
+  {
+   "server": "tg6.vpncontrol.online",
+   "port": 8443,
+   "secret": "eebbaf9914b3e66e02ad14c3f99d39d92973332e616d617a6f6e6177732e636f6d"
+  },
+  {
    "server": "tg8.lava-pro.ru",
    "port": 443,
    "secret": "eef03739c4c35cebd9fb87e4508b98d5f07467382e6c6176612d70726f2e7275"
@@ -891,11 +891,6 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "www.tgda.best",
-   "port": 443,
-   "secret": "ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374"
-  },
-  {
    "server": "www.zone51.online",
    "port": 443,
    "secret": "eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65"
@@ -906,5 +901,5 @@
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
   }
  ],
- "count": 181
+ "count": 180
 }
