@@ -1,27 +1,39 @@
 {
  "proxies": [
   {
-   "server": "217.60.252.225",
-   "port": 443,
-   "secret": "dddf3b8a760a51f2fd7c24f8a2fc26327f",
-   "ping": 102
+   "server": "172.239.117.48",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 108
+  },
+  {
+   "server": "172.239.233.230",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 109
   },
   {
    "server": "199.246.127.144",
    "port": 443,
    "secret": "0b0205af4ea1511058c799a11f75287b",
-   "ping": 119
+   "ping": 113
+  },
+  {
+   "server": "172.233.35.41",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 121
+  },
+  {
+   "server": "hajmohsen.ertasf.co.uk",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 132
   },
   {
    "server": "89.167.57.165",
    "port": 443,
    "secret": "dda7baebc03d052682327df716cc54ae6a",
-   "ping": 133
-  },
-  {
-   "server": "185.126.237.143",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09",
    "ping": 135
   },
   {
@@ -31,114 +43,114 @@
    "ping": 140
   },
   {
-   "server": "185.19.40.108",
+   "server": "185.126.237.143",
    "port": 4455,
    "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 141
+   "ping": 140
   },
   {
    "server": "185.19.40.94",
    "port": 4455,
    "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 145
-  },
-  {
-   "server": "jadaid.pspro9.co.uk",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 156
-  },
-  {
-   "server": "Samecore.sincevidaokthen.co.uk",
-   "port": 443,
-   "secret": "ca2a359591ad2004613c455c1f4d8d90",
-   "ping": 156
-  },
-  {
-   "server": "iphone.sincevidaokthen.co.uk",
-   "port": 443,
-   "secret": "6fad7a2d1f258d09a776c9242ff16872",
-   "ping": 157
-  },
-  {
-   "server": "yakarimabad.online",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09",
    "ping": 158
   },
   {
-   "server": "89.167.57.165.sslip.io",
-   "port": 443,
-   "secret": "dda7baebc03d052682327df716cc54ae6a",
-   "ping": 185
-  },
-  {
-   "server": "tazenafas.dingi3.co.uk",
+   "server": "185.19.40.108",
    "port": 4455,
    "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 186
-  },
-  {
-   "server": "tg2.x6.homes",
-   "port": 7443,
-   "secret": "876b09f14db7c91c7db1989c38661f49",
-   "ping": 191
-  },
-  {
-   "server": "broxy.saatchi.space",
-   "port": 443,
-   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 200
-  },
-  {
-   "server": "my.1py.ir",
-   "port": 443,
-   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 300
-  },
-  {
-   "server": "hajmohsen.ertasf.co.uk",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 307
-  },
-  {
-   "server": "pr.6ml.ir",
-   "port": 443,
-   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 311
-  },
-  {
-   "server": "you.1py.ir",
-   "port": 443,
-   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 319
+   "ping": 163
   },
   {
    "server": "bo0ji.co.uk.",
    "port": 443,
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 329
+   "ping": 164
+  },
+  {
+   "server": "broxy.saatchi.space",
+   "port": 443,
+   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+   "ping": 169
+  },
+  {
+   "server": "iphone.sincevidaokthen.co.uk",
+   "port": 443,
+   "secret": "6fad7a2d1f258d09a776c9242ff16872",
+   "ping": 178
+  },
+  {
+   "server": "Samecore.sincevidaokthen.co.uk",
+   "port": 443,
+   "secret": "ca2a359591ad2004613c455c1f4d8d90",
+   "ping": 178
   },
   {
    "server": "pr.sincevidaokthen.co.uk",
    "port": 443,
    "secret": "ede6397df0e9f9e084513bc792cc4250",
-   "ping": 341
+   "ping": 181
   },
   {
-   "server": "unrestrict.online",
+   "server": "Melli.sincevidaokthen.co.uk",
    "port": 8443,
-   "secret": "4b6ff2f33b66b7f6e384bf77d9f9c030",
-   "ping": 489
+   "secret": "838619267a919dacbdef5e65f34a1043",
+   "ping": 186
+  },
+  {
+   "server": "jadaid.pspro9.co.uk",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 187
+  },
+  {
+   "server": "yakarimabad.online",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 189
+  },
+  {
+   "server": "my.1py.ir",
+   "port": 443,
+   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+   "ping": 246
+  },
+  {
+   "server": "tazenafas.dingi3.co.uk",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 255
+  },
+  {
+   "server": "you.1py.ir",
+   "port": 443,
+   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+   "ping": 263
+  },
+  {
+   "server": "89.167.57.165.sslip.io",
+   "port": 443,
+   "secret": "dda7baebc03d052682327df716cc54ae6a",
+   "ping": 267
   },
   {
    "server": "ram7.co.uk",
    "port": 4455,
    "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 569
+   "ping": 290
+  },
+  {
+   "server": "pr.6ml.ir",
+   "port": 443,
+   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+   "ping": 343
+  },
+  {
+   "server": "tg2.x6.homes",
+   "port": 7443,
+   "secret": "876b09f14db7c91c7db1989c38661f49",
+   "ping": 405
   }
  ],
- "count": 23,
- "checked": 196
+ "count": 25,
+ "checked": 209
 }

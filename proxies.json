@@ -21,11 +21,6 @@
    "secret": "eeef830c043276cb791a3998fe2002da6a7570646174652e6d6963726f736f66742e636f6d"
   },
   {
-   "server": "167.233.176.245",
-   "port": 443,
-   "secret": "3WnC67mHdpigPII8f31lFVQ"
-  },
-  {
    "server": "167.233.184.2",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
@@ -36,9 +31,29 @@
    "secret": "7gAAAAAAAAAAAAAAAAAAAAA="
   },
   {
+   "server": "168.119.142.41",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
    "server": "168.119.142.46",
    "port": 443,
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
+   "server": "172.233.35.41",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "server": "172.239.117.48",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "server": "172.239.233.230",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
   },
   {
    "server": "176.65.135.69",
@@ -101,9 +116,9 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "46.224.111.156",
+   "server": "4x4.subaru-volga.com",
    "port": 443,
-   "secret": "3TwTmGAQeGOBC-hNCqTgj2k"
+   "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
   },
   {
    "server": "5.222.101.43",
@@ -137,8 +152,18 @@
   },
   {
    "server": "5.222.61.104",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "5.222.61.104",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "5.222.69.176",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
    "server": "5.222.69.176",
@@ -147,6 +172,11 @@
   },
   {
    "server": "5.222.73.79",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "5.222.86.50",
    "port": 7443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
@@ -194,6 +224,11 @@
    "server": "65.109.11.103",
    "port": 443,
    "secret": "pnzWrdYnZwQWdSa96haZeQ"
+  },
+  {
+   "server": "65.109.147.39",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
    "server": "65.109.248.130",
@@ -456,6 +491,11 @@
    "secret": "eea9bf6807ab1fccfb24817bcb05189bf3686f66662e7275"
   },
   {
+   "server": "delta.sorrelbay.xyz",
+   "port": 443,
+   "secret": "ee639c86e8980a547e7797252e8649fb5562726f777365722e79616e6465782e7275"
+  },
+  {
    "server": "dns.speed-benz.co.uk",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -486,6 +526,11 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
+   "server": "fable.ashwren.xyz",
+   "port": 8443,
+   "secret": "ee639c86e8980a547e7797252e8649fb55786170692e6f7a6f6e2e7275"
+  },
+  {
    "server": "fast.prxtg.top",
    "port": 443,
    "secret": "ee2c6cbde6f1e8947d8495ea1de476fc0b64726976652e676f6f676c652e636f6d"
@@ -496,6 +541,11 @@
    "secret": "eea767a7821af88983492880c0752e434264726976652e676f6f676c652e636f6d"
   },
   {
+   "server": "flora.kelpmoor.xyz",
+   "port": 8443,
+   "secret": "eeabbf933a938f8daa01aa18c13178fef96f7a6f6e2e7275"
+  },
+  {
    "server": "free-vpn-maxvpn.maxvpn.me",
    "port": 2053,
    "secret": "eee613e5ad5a715b314a795b63ef63c0467777772e676f6f676c652e636f6d"
@@ -504,6 +554,11 @@
    "server": "freeconnect.lol",
    "port": 443,
    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
+  },
+  {
+   "server": "galaxycosmos.kelpmoor.xyz",
+   "port": 8443,
+   "secret": "ee639c86e8980a547e7797252e8649fb55617669746f2e7275"
   },
   {
    "server": "glademoon.kelpmoor.xyz",
@@ -626,6 +681,11 @@
    "secret": "eeaa3dafa086fdedb3ba008f1d59a24f7a6d61782e7275"
   },
   {
+   "server": "marbleharbor.ashwren.xyz",
+   "port": 443,
+   "secret": "ee639c86e8980a547e7797252e8649fb556f7a6f6e2e7275"
+  },
+  {
    "server": "matrixxx.vip",
    "port": 443,
    "secret": "eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970"
@@ -649,6 +709,11 @@
    "server": "mio.mozitop.co.uk",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "moonbasil.sorrelbay.xyz",
+   "port": 443,
+   "secret": "eeabbf933a938f8daa01aa18c13178fef9706574726f766963682e7275"
   },
   {
    "server": "mt.wexproxy.com",
@@ -981,5 +1046,5 @@
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
   }
  ],
- "count": 196
+ "count": 209
 }
