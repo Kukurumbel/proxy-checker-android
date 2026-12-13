@@ -116,6 +116,11 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
+   "server": "45.94.31.240",
+   "port": 443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "4x4.subaru-volga.com",
    "port": 443,
    "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
@@ -131,11 +136,6 @@
    "secret": "dd104462821249bd7ac519130220c25d09"
   },
   {
-   "server": "5.222.28.84",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
    "server": "5.222.31.158",
    "port": 8443,
    "secret": "dd104462821249bd7ac519130220c25d09"
@@ -146,11 +146,6 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "5.222.37.226",
-   "port": 7443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "5.222.61.104",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
@@ -159,11 +154,6 @@
    "server": "5.222.69.176",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "5.222.73.79",
-   "port": 7443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
    "server": "5.222.86.50",
@@ -236,6 +226,16 @@
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
+   "server": "83.243.86.228",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "83.243.86.232",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "85.133.196.10",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
@@ -292,11 +292,6 @@
   },
   {
    "server": "85.133.219.16",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "85.133.219.23",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
@@ -396,6 +391,11 @@
    "secret": "eee52cb5da0aa1b455398ca3d22b2bd07573332e616d617a6f6e6177732e636f6d"
   },
   {
+   "server": "94.249.148.197",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "95.217.193.214",
    "port": 443,
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
@@ -409,6 +409,11 @@
    "server": "aaa.pikov.online",
    "port": 443,
    "secret": "eef5e5f9cdd1221f3e3664ab39ee24a8186161612e70696b6f762e6f6e6c696e65"
+  },
+  {
+   "server": "aMBer.heronglade.space",
+   "port": 443,
+   "secret": "ee33533a05e7be2f20824c163f61985faa616d6265722e6865726f6e676c6164652e7370616365"
   },
   {
    "server": "anchorjade.silkgalaxy.click",
@@ -504,6 +509,16 @@
    "server": "cloVercHerry.sorrelbay.xyz",
    "port": 443,
    "secret": "ee4b23f8b79c6cf5f0edd3030c5e9acca2706574726f766963682e7275"
+  },
+  {
+   "server": "coBalt.sorrelbay.xyz",
+   "port": 8443,
+   "secret": "ee2a72fc96a918d760d68fa48783cb17fe636f62616c742e736f7272656c6261792e78797a"
+  },
+  {
+   "server": "coRal.velvetwindow.cc",
+   "port": 8443,
+   "secret": "ee33533a05e7be2f20824c163f61985faa636f72616c2e76656c76657477696e646f772e6363"
   },
   {
    "server": "delta.sorrelbay.xyz",
@@ -726,6 +741,11 @@
    "secret": "eecb0a02b1b5ce0e27138307ccf416856e686f66662e7275"
   },
   {
+   "server": "lAUrelbamboo.sorrelbay.xyz",
+   "port": 443,
+   "secret": "ee1bcb773581c1dda3ea34dea0705ac20b617669746f2e7275"
+  },
+  {
    "server": "m2.badwwiwn.win",
    "port": 443,
    "secret": "eed2331bea788cb6fbec8a0e0fe4b17c80706574726f766963682e7275"
@@ -759,6 +779,11 @@
    "server": "Melli.sincevidaokthen.co.uk",
    "port": 8443,
    "secret": "838619267a919dacbdef5e65f34a1043"
+  },
+  {
+   "server": "miNT.ashwren.xyz",
+   "port": 8443,
+   "secret": "ee1bcb773581c1dda3ea34dea0705ac20b6f7a6f6e2e7275"
   },
   {
    "server": "mio.mozitop.co.uk",
@@ -849,6 +874,16 @@
    "server": "opalautumn.ashwren.xyz",
    "port": 8443,
    "secret": "ee35b77f4185bde986b7b7eb06888207b66f70616c617574756d6e2e6173687772656e2e78797a"
+  },
+  {
+   "server": "opalhorizOn.sorrelbay.xyz",
+   "port": 443,
+   "secret": "ee1bcb773581c1dda3ea34dea0705ac20b6f7a6f6e2e7275"
+  },
+  {
+   "server": "orChid.kelpmoor.xyz",
+   "port": 8443,
+   "secret": "ee1bcb773581c1dda3ea34dea0705ac20b62726f777365722e79616e6465782e7275"
   },
   {
    "server": "orchidpixel.paperteapot.com",
@@ -949,6 +984,11 @@
    "server": "ru-download.antenna-mzt.live",
    "port": 443,
    "secret": "eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665"
+  },
+  {
+   "server": "Rubygalaxy.kelpmoor.xyz",
+   "port": 443,
+   "secret": "ee2a72fc96a918d760d68fa48783cb17fe7275627967616c6178792e6b656c706d6f6f722e78797a"
   },
   {
    "server": "rubywinter.silkgalaxy.click",
@@ -1141,5 +1181,5 @@
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
   }
  ],
- "count": 228
+ "count": 236
 }

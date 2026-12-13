@@ -4,129 +4,117 @@
    "server": "172.233.206.160",
    "port": 8443,
    "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 18
-  },
-  {
-   "server": "172.239.233.230",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 99
-  },
-  {
-   "server": "172.239.117.48",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 101
+   "ping": 34
   },
   {
    "server": "hajmohsen.ertasf.co.uk",
    "port": 8443,
    "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 127
+   "ping": 73
   },
   {
-   "server": "185.126.237.143",
-   "port": 4455,
+   "server": "172.239.117.48",
+   "port": 8443,
    "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 132
+   "ping": 110
+  },
+  {
+   "server": "172.239.233.230",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 126
   },
   {
    "server": "185.19.40.108",
    "port": 4455,
    "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 135
-  },
-  {
-   "server": "185.126.237.124",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 151
-  },
-  {
-   "server": "yakarimabad.online",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 152
+   "ping": 146
   },
   {
    "server": "185.19.40.94",
    "port": 4455,
    "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 153
-  },
-  {
-   "server": "iphone.sincevidaokthen.co.uk",
-   "port": 443,
-   "secret": "6fad7a2d1f258d09a776c9242ff16872",
-   "ping": 163
-  },
-  {
-   "server": "Melli.sincevidaokthen.co.uk",
-   "port": 8443,
-   "secret": "838619267a919dacbdef5e65f34a1043",
-   "ping": 184
-  },
-  {
-   "server": "tazenafas.dingi3.co.uk",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 193
-  },
-  {
-   "server": "you.1py.ir",
-   "port": 443,
-   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 229
-  },
-  {
-   "server": "ram7.co.uk",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 240
+   "ping": 146
   },
   {
    "server": "broxy.saatchi.space",
    "port": 443,
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 279
+   "ping": 160
   },
   {
    "server": "bo0ji.co.uk.",
    "port": 443,
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 316
+   "ping": 173
+  },
+  {
+   "server": "185.126.237.124",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 175
+  },
+  {
+   "server": "185.126.237.143",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 181
+  },
+  {
+   "server": "yakarimabad.online",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 184
+  },
+  {
+   "server": "Melli.sincevidaokthen.co.uk",
+   "port": 8443,
+   "secret": "838619267a919dacbdef5e65f34a1043",
+   "ping": 185
   },
   {
    "server": "jadaid.pspro9.co.uk",
    "port": 4455,
    "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 351
-  },
-  {
-   "server": "tg2.x6.homes",
-   "port": 7443,
-   "secret": "876b09f14db7c91c7db1989c38661f49",
-   "ping": 450
-  },
-  {
-   "server": "pr.6ml.ir",
-   "port": 443,
-   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 486
-  },
-  {
-   "server": "193.5.250.153",
-   "port": 443,
-   "secret": "b5d512deda6557a38b03e22b921bf062",
-   "ping": 1160
+   "ping": 194
   },
   {
    "server": "my.1py.ir",
    "port": 443,
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 1282
+   "ping": 262
+  },
+  {
+   "server": "ram7.co.uk",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 272
+  },
+  {
+   "server": "pr.6ml.ir",
+   "port": 443,
+   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+   "ping": 274
+  },
+  {
+   "server": "you.1py.ir",
+   "port": 443,
+   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+   "ping": 274
+  },
+  {
+   "server": "tazenafas.dingi3.co.uk",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 277
+  },
+  {
+   "server": "tg2.x6.homes",
+   "port": 7443,
+   "secret": "876b09f14db7c91c7db1989c38661f49",
+   "ping": 482
   }
  ],
- "count": 21,
- "checked": 228
+ "count": 19,
+ "checked": 236
 }
