@@ -631,11 +631,6 @@
    "secret": "ee18d6f7408c9eaba7ad56afaa88c4de0c67616c6178792e76616c656e6361726f6173742e636f6d"
   },
   {
-   "server": "galaxycosmos.kelpmoor.xyz",
-   "port": 8443,
-   "secret": "ee639c86e8980a547e7797252e8649fb55617669746f2e7275"
-  },
-  {
    "server": "glademoon.kelpmoor.xyz",
    "port": 443,
    "secret": "eefc98fa5e7b3ea64e5a098c9563a80eed676c6164656d6f6f6e2e6b656c706d6f6f722e78797a"
@@ -789,21 +784,6 @@
    "server": "lightmeaDow.ashwren.xyz",
    "port": 8443,
    "secret": "ee19985ef4c0f2c3677c8296c771726d00786170692e6f7a6f6e2e7275"
-  },
-  {
-   "server": "m2.badwwiwn.win",
-   "port": 443,
-   "secret": "eed2331bea788cb6fbec8a0e0fe4b17c80706574726f766963682e7275"
-  },
-  {
-   "server": "m3.badwwiwn.win",
-   "port": 443,
-   "secret": "eeaa3dafa086fdedb3ba008f1d59a24f7a6d61782e7275"
-  },
-  {
-   "server": "marbleharbor.ashwren.xyz",
-   "port": 443,
-   "secret": "ee639c86e8980a547e7797252e8649fb556f7a6f6e2e7275"
   },
   {
    "server": "matrixxx.vip",
@@ -1021,6 +1001,11 @@
    "secret": "ee0877c2baccb77b19fb8dac58c285320f70696e652e76656c76657477696e646f772e6363"
   },
   {
+   "server": "pinebrook.paperteapot.com",
+   "port": 8443,
+   "secret": "ee0d26252934bc51c462b3ff58e0fe53ce70696e6562726f6f6b2e7061706572746561706f742e636f6d"
+  },
+  {
    "server": "plum.dornavolt.com",
    "port": 8443,
    "secret": "eeacef3237ee0e341cde2b41542daced31706c756d2e646f726e61766f6c742e636f6d"
@@ -1089,6 +1074,11 @@
    "server": "ridgethunder.brenktech.com",
    "port": 8443,
    "secret": "ee5f9acd8b0cc448c42829dff982efd49c72696467657468756e6465722e6272656e6b746563682e636f6d"
+  },
+  {
+   "server": "river.ostrelcraft.com",
+   "port": 443,
+   "secret": "ee0d26252934bc51c462b3ff58e0fe53ce72697665722e6f737472656c63726166742e636f6d"
   },
   {
    "server": "rknfuck.xyz",
@@ -1381,5 +1371,5 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   }
  ],
- "count": 276
+ "count": 274
 }
