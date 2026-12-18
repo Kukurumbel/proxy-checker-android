@@ -56,6 +56,11 @@
    "secret": "dd104462821249bd7ac519130220c25d09"
   },
   {
+   "server": "185.19.40.94",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
    "server": "193.5.250.153",
    "port": 443,
    "secret": "b5d512deda6557a38b03e22b921bf062"
@@ -122,6 +127,11 @@
   },
   {
    "server": "62.60.223.35",
+   "port": 8080,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "62.60.223.40",
    "port": 8080,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
@@ -396,6 +406,11 @@
    "secret": "ee19985ef4c0f2c3677c8296c771726d006f7a6f6e2e7275"
   },
   {
+   "server": "awd.subaru-volga.com",
+   "port": 443,
+   "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
+  },
+  {
    "server": "azure.valencaroast.com",
    "port": 8443,
    "secret": "ee18d6f7408c9eaba7ad56afaa88c4de0c617a7572652e76616c656e6361726f6173742e636f6d"
@@ -404,6 +419,11 @@
    "server": "azure.valencaroast.com",
    "port": 8443,
    "secret": "ee375ea1c51c7006b9c3276f31e9f792b2617a7572652e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "server": "barsik.subaru-volga.com",
+   "port": 443,
+   "secret": "ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c"
   },
   {
    "server": "basIL.kelpmoor.xyz",
@@ -449,21 +469,6 @@
    "server": "cdn.turboass.live",
    "port": 443,
    "secret": "7lERb0AYorPfyb2ihsUq_p9lZGdlLnR1cmJvYXNzLmxpdmU"
-  },
-  {
-   "server": "cdncoast.com",
-   "port": 443,
-   "secret": "eea0802366dd565a104bdfb2f9e390c2d4686f66662e7275"
-  },
-  {
-   "server": "cdncove.com",
-   "port": 443,
-   "secret": "eea9bf6807ab1fccfb24817bcb05189bf3686f66662e7275"
-  },
-  {
-   "server": "cdncrest.org",
-   "port": 443,
-   "secret": "eef552bc71f558e74dcdd4300a950b493c686f66662e7275"
   },
   {
    "server": "cdnlagoon.com",
@@ -599,11 +604,6 @@
    "server": "figflora.brenktech.com",
    "port": 8443,
    "secret": "eed5333365c13229e0cc6430700259fb16666967666c6f72612e6272656e6b746563682e636f6d"
-  },
-  {
-   "server": "FLint.ashwren.xyz",
-   "port": 443,
-   "secret": "eee2c5518fbe2912afd486461741874a5462726f777365722e79616e6465782e7275"
   },
   {
    "server": "free-vpn-maxvpn.maxvpn.me",
@@ -749,6 +749,11 @@
    "server": "kima.rabotaet.online",
    "port": 443,
    "secret": "ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65"
+  },
+  {
+   "server": "kvas.kemerovo.online",
+   "port": 8443,
+   "secret": "ee888877776666555544443333222211117474322e6d79726b612e6469676974616c"
   },
   {
    "server": "lagoon.dornavolt.com",
@@ -906,11 +911,6 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "novA.sorrelbay.xyz",
-   "port": 8443,
-   "secret": "eee2c5518fbe2912afd486461741874a54617669746f2e7275"
-  },
-  {
    "server": "nyakawai.shop",
    "port": 443,
    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
@@ -989,6 +989,11 @@
    "server": "ottergLow.sorrelbay.xyz",
    "port": 8443,
    "secret": "ee5af56d14a5e30c77bcf240e6bb6975b6786170692e6f7a6f6e2e7275"
+  },
+  {
+   "server": "parts.kemerovo.online",
+   "port": 443,
+   "secret": "ee1111222233334444555566667777888874342e6d79726b612e6469676974616c"
   },
   {
    "server": "PetAl.sorrelbay.xyz",
@@ -1106,11 +1111,6 @@
    "secret": "ee2a72fc96a918d760d68fa48783cb17fe7275627967616c6178792e6b656c706d6f6f722e78797a"
   },
   {
-   "server": "Rudmoain.co.uk.",
-   "port": 443,
-   "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
-  },
-  {
    "server": "sageharvest.valencaroast.com",
    "port": 8443,
    "secret": "ee375ea1c51c7006b9c3276f31e9f792b273616765686172766573742e76616c656e6361726f6173742e636f6d"
@@ -1199,6 +1199,11 @@
    "server": "sunprism.valencaroast.com",
    "port": 8443,
    "secret": "ee388a089dcaef06f7985e090437486c4f73756e707269736d2e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "server": "Suodbo.co.uk.",
+   "port": 443,
+   "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
   },
   {
    "server": "support.infinityhalo.co.uk.",
@@ -1351,5 +1356,5 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   }
  ],
- "count": 270
+ "count": 271
 }
