@@ -51,16 +51,6 @@
    "secret": "dd104462821249bd7ac519130220c25d09"
   },
   {
-   "server": "185.19.40.74",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "server": "185.19.40.94",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
    "server": "193.5.250.153",
    "port": 443,
    "secret": "b5d512deda6557a38b03e22b921bf062"
@@ -1356,5 +1346,5 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   }
  ],
- "count": 271
+ "count": 269
 }
