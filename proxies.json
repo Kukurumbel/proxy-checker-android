@@ -71,11 +71,6 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "5.34.181.123",
-   "port": 443,
-   "secret": "ee2768df4356cae0044cde30ec33928cfa7777772e676f6f676c652e636f6d"
-  },
-  {
    "server": "62.60.223.10",
    "port": 8080,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
@@ -371,11 +366,6 @@
    "secret": "eeacef3237ee0e341cde2b41542daced31617574756d6e2e646f726e61766f6c742e636f6d"
   },
   {
-   "server": "autumNpolar.kelpmoor.xyz",
-   "port": 443,
-   "secret": "ee19985ef4c0f2c3677c8296c771726d006f7a6f6e2e7275"
-  },
-  {
    "server": "awd.subaru-volga.com",
    "port": 443,
    "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
@@ -389,6 +379,11 @@
    "server": "azure.valencaroast.com",
    "port": 8443,
    "secret": "ee375ea1c51c7006b9c3276f31e9f792b2617a7572652e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "server": "azure.valencaroast.com",
+   "port": 8443,
+   "secret": "eec8c59c69280e0bb57e5f4e90cbf7c876617a7572652e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "barsik.subaru-volga.com",
@@ -541,6 +536,11 @@
    "secret": "ee375ea1c51c7006b9c3276f31e9f792b2656d6265726372797374616c2e76616c656e6361726f6173742e636f6d"
   },
   {
+   "server": "embercrystal.valencaroast.com",
+   "port": 8443,
+   "secret": "eec8c59c69280e0bb57e5f4e90cbf7c876656d6265726372797374616c2e76616c656e6361726f6173742e636f6d"
+  },
+  {
    "server": "exiscos.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -589,11 +589,6 @@
    "server": "gram.blog",
    "port": 853,
    "secret": "ee695c0e4188358e4ebb6d7a489185f6a96d742e6772616d2e796f75"
-  },
-  {
-   "server": "haRvest.baysolar.click",
-   "port": 443,
-   "secret": "ee5af56d14a5e30c77bcf240e6bb6975b6686172766573742e626179736f6c61722e636c69636b"
   },
   {
    "server": "harvestlunar.valencaroast.com",
@@ -751,11 +746,6 @@
    "secret": "ee18d6f7408c9eaba7ad56afaa88c4de0c6c696768742e76616c656e6361726f6173742e636f6d"
   },
   {
-   "server": "lightmeaDow.ashwren.xyz",
-   "port": 8443,
-   "secret": "ee19985ef4c0f2c3677c8296c771726d00786170692e6f7a6f6e2e7275"
-  },
-  {
    "server": "matrixxx.vip",
    "port": 443,
    "secret": "eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970"
@@ -894,11 +884,6 @@
    "server": "oasissapphire.brenktech.com",
    "port": 8443,
    "secret": "ee801b67c6a7ac77c031e32ba25b8381006f6173697373617070686972652e6272656e6b746563682e636f6d"
-  },
-  {
-   "server": "oasisSpark.sorrelbay.xyz",
-   "port": 443,
-   "secret": "ee19985ef4c0f2c3677c8296c771726d00617669746f2e7275"
   },
   {
    "server": "ocean.brenktech.com",
@@ -1221,11 +1206,6 @@
    "secret": "ee3c8522eb08f052da4a79f1735474340974686973746c652e7061706572746561706f742e636f6d"
   },
   {
-   "server": "tHunder.ashwren.xyz",
-   "port": 8443,
-   "secret": "ee19985ef4c0f2c3677c8296c771726d0062726f777365722e79616e6465782e7275"
-  },
-  {
    "server": "Tide.kelpmoor.xyz",
    "port": 443,
    "secret": "ee5af56d14a5e30c77bcf240e6bb6975b6706574726f766963682e7275"
@@ -1239,11 +1219,6 @@
    "server": "top.fastprx.top",
    "port": 443,
    "secret": "ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275"
-  },
-  {
-   "server": "tulIP.ashwren.xyz",
-   "port": 8443,
-   "secret": "ee5af56d14a5e30c77bcf240e6bb6975b674756c69702e6173687772656e2e78797a"
   },
   {
    "server": "tulip.kelpmoor.xyz",
@@ -1346,5 +1321,5 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   }
  ],
- "count": 269
+ "count": 264
 }
