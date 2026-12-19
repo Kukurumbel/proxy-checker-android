@@ -71,6 +71,11 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
+   "server": "4x4.subaru-volga.com",
+   "port": 443,
+   "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
+  },
+  {
    "server": "62.60.223.10",
    "port": 8080,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
@@ -114,6 +119,11 @@
    "server": "65.109.11.103",
    "port": 443,
    "secret": "dda67cd6add6276704167526bdea169979"
+  },
+  {
+   "server": "65.109.147.39",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
    "server": "65.21.227.204",
@@ -196,6 +206,11 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
+   "server": "85.133.196.70",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "85.133.196.75",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
@@ -216,17 +231,7 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "85.133.219.16",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "85.133.219.35",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "85.133.219.36",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
@@ -386,6 +391,11 @@
    "secret": "eec8c59c69280e0bb57e5f4e90cbf7c876617a7572652e76616c656e6361726f6173742e636f6d"
   },
   {
+   "server": "b-telega.shop",
+   "port": 443,
+   "secret": "ee9a3f90be73d8392fd072f9860a2699de622d74656c6567612e73686f70"
+  },
+  {
    "server": "barsik.subaru-volga.com",
    "port": 443,
    "secret": "ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c"
@@ -434,21 +444,6 @@
    "server": "ccc.horizon555.co.uk",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "cdnlagoon.com",
-   "port": 443,
-   "secret": "ee60ebbcabdb276d7f300c633af3ae2449686f66662e7275"
-  },
-  {
-   "server": "cdnmarina.com",
-   "port": 443,
-   "secret": "ee1cb0e93889a416870dfa31b58f59f4bd686f66662e7275"
-  },
-  {
-   "server": "cdnpulse.org",
-   "port": 443,
-   "secret": "ee7e185e117250b203d3b1524c9199e5b0686f66662e7275"
   },
   {
    "server": "cedar.brenktech.com",
@@ -766,11 +761,6 @@
    "secret": "ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b"
   },
   {
-   "server": "Meadowsnow.sorrelbay.xyz",
-   "port": 443,
-   "secret": "ee2a72fc96a918d760d68fa48783cb17fe62726f777365722e79616e6465782e7275"
-  },
-  {
    "server": "media.davay.click",
    "port": 443,
    "secret": "ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b"
@@ -1001,6 +991,11 @@
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
   },
   {
+   "server": "pr.sincevidaokthen.co.uk",
+   "port": 443,
+   "secret": "ede6397df0e9f9e084513bc792cc4250"
+  },
+  {
    "server": "prairie.brenktech.com",
    "port": 8443,
    "secret": "ee4221a81a2d7e2b542772a118adcd18e9707261697269652e6272656e6b746563682e636f6d"
@@ -1101,11 +1096,6 @@
    "secret": "ca2a359591ad2004613c455c1f4d8d90"
   },
   {
-   "server": "Silver.kelpmoor.xyz",
-   "port": 8443,
-   "secret": "ee2a72fc96a918d760d68fa48783cb17fe6f7a6f6e2e7275"
-  },
-  {
    "server": "silver.valencaroast.com",
    "port": 8443,
    "secret": "ee83ea5cdece6c69c66f88fe2e71bd0b2c73696c7665722e76616c656e6361726f6173742e636f6d"
@@ -1144,6 +1134,11 @@
    "server": "star.valencaroast.com",
    "port": 8443,
    "secret": "ee83ea5cdece6c69c66f88fe2e71bd0b2c737461722e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "server": "static.b-telega.shop",
+   "port": 443,
+   "secret": "ee9a3f90be73d8392fd072f9860a2699de7374617469632e622d74656c6567612e73686f70"
   },
   {
    "server": "stonedrift.brenktech.com",
@@ -1321,5 +1316,5 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   }
  ],
- "count": 264
+ "count": 263
 }
