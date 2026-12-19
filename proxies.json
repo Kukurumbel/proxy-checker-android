@@ -31,16 +31,6 @@
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
-   "server": "172.233.206.160",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
-   "server": "172.233.35.41",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
    "server": "176.65.135.69",
    "port": 443,
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
@@ -421,6 +411,11 @@
    "secret": "eeca539d6c7694dcc6e2550286024a9617617669746f2e7275"
   },
   {
+   "server": "baypath.valencaroast.com",
+   "port": 8443,
+   "secret": "eec8c59c69280e0bb57e5f4e90cbf7c876626179706174682e76616c656e6361726f6173742e636f6d"
+  },
+  {
    "server": "beacoN.silkgalaxy.click",
    "port": 8443,
    "secret": "eee13a3b48b7128c8f851c975cf595afd5626561636f6e2e73696c6b67616c6178792e636c69636b"
@@ -506,6 +501,11 @@
    "secret": "ee871ae1e69f028a16ddc3d46a230c4831636f62616c74666c6f72612e646f726e61766f6c742e636f6d"
   },
   {
+   "server": "cometsage.brenktech.com",
+   "port": 8443,
+   "secret": "eecac99ecf849825c59b9dcad58c449cd8636f6d6574736167652e6272656e6b746563682e636f6d"
+  },
+  {
    "server": "coRal.velvetwindow.cc",
    "port": 8443,
    "secret": "ee33533a05e7be2f20824c163f61985faa636f72616c2e76656c76657477696e646f772e6363"
@@ -524,11 +524,6 @@
    "server": "crestmIsT.velvetwindow.cc",
    "port": 8443,
    "secret": "eeaf7f6f53296502f28927ec2998b1e69363726573746d6973742e76656c76657477696e646f772e6363"
-  },
-  {
-   "server": "deltapaLM.kelpmoor.xyz",
-   "port": 8443,
-   "secret": "ee1b23e2b8b77686e9178974a63cef7b786f7a6f6e2e7275"
   },
   {
    "server": "dEW.sorrelbay.xyz",
@@ -596,11 +591,6 @@
    "secret": "eed5333365c13229e0cc6430700259fb16666967666c6f72612e6272656e6b746563682e636f6d"
   },
   {
-   "server": "free-vpn-maxvpn.maxvpn.me",
-   "port": 2053,
-   "secret": "eee613e5ad5a715b314a795b63ef63c0467777772e676f6f676c652e636f6d"
-  },
-  {
    "server": "freeconnect.lol",
    "port": 443,
    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
@@ -624,11 +614,6 @@
    "server": "gram.blog",
    "port": 853,
    "secret": "ee695c0e4188358e4ebb6d7a489185f6a96d742e6772616d2e796f75"
-  },
-  {
-   "server": "hajmohsen.ertasf.co.uk",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09"
   },
   {
    "server": "haRvest.baysolar.click",
@@ -716,11 +701,6 @@
    "secret": "eeb9478930caeb94cf2d4cc1841cc587bf69766f727964656c74612e626179736f6c61722e636c69636b"
   },
   {
-   "server": "ivoryharBoR.ashwren.xyz",
-   "port": 443,
-   "secret": "ee1b23e2b8b77686e9178974a63cef7b78706574726f766963682e7275"
-  },
-  {
    "server": "jhndoes.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -774,6 +754,11 @@
    "server": "lemon.dornavolt.com",
    "port": 8443,
    "secret": "ee871ae1e69f028a16ddc3d46a230c48316c656d6f6e2e646f726e61766f6c742e636f6d"
+  },
+  {
+   "server": "lemonzephyr.brenktech.com",
+   "port": 8443,
+   "secret": "eecac99ecf849825c59b9dcad58c449cd86c656d6f6e7a65706879722e6272656e6b746563682e636f6d"
   },
   {
    "server": "light.dornavolt.com",
@@ -859,6 +844,11 @@
    "server": "mist.ostrelcraft.com",
    "port": 8443,
    "secret": "eee8fbd90e305d245c751fd708c9c21c5b6d6973742e6f737472656c63726166742e636f6d"
+  },
+  {
+   "server": "mistbrook.valencaroast.com",
+   "port": 8443,
+   "secret": "eec8c59c69280e0bb57e5f4e90cbf7c8766d69737462726f6f6b2e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "mkima.davay.click",
@@ -1346,5 +1336,5 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   }
  ],
- "count": 269
+ "count": 267
 }
