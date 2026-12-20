@@ -31,11 +31,6 @@
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
-   "server": "185.19.40.108",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09"
-  },
-  {
    "server": "193.5.250.153",
    "port": 443,
    "secret": "b5d512deda6557a38b03e22b921bf062"
@@ -56,6 +51,11 @@
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
+   "server": "195.201.193.125",
+   "port": 443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "217.60.252.225",
    "port": 443,
    "secret": "dddf3b8a760a51f2fd7c24f8a2fc26327f"
@@ -64,6 +64,11 @@
    "server": "3etare.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "45.94.31.200",
+   "port": 443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
    "server": "45.94.31.240",
@@ -404,6 +409,11 @@
    "server": "basIL.kelpmoor.xyz",
    "port": 8443,
    "secret": "eeca539d6c7694dcc6e2550286024a9617617669746f2e7275"
+  },
+  {
+   "server": "baymeadow.valencaroast.com",
+   "port": 8443,
+   "secret": "eed242117f265be868ba9e8d247750b9626261796d6561646f772e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "baypath.valencaroast.com",
@@ -811,6 +821,11 @@
    "secret": "eec8c59c69280e0bb57e5f4e90cbf7c8766d69737462726f6f6b2e76616c656e6361726f6173742e636f6d"
   },
   {
+   "server": "misthaven.valencaroast.com",
+   "port": 8443,
+   "secret": "eed242117f265be868ba9e8d247750b9626d697374686176656e2e76616c656e6361726f6173742e636f6d"
+  },
+  {
    "server": "mkima.davay.click",
    "port": 443,
    "secret": "ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b"
@@ -924,11 +939,6 @@
    "server": "otter.sorrelbay.xyz",
    "port": 8443,
    "secret": "eefc98fa5e7b3ea64e5a098c9563a80eed6f747465722e736f7272656c6261792e78797a"
-  },
-  {
-   "server": "ottergLow.sorrelbay.xyz",
-   "port": 8443,
-   "secret": "ee5af56d14a5e30c77bcf240e6bb6975b6786170692e6f7a6f6e2e7275"
   },
   {
    "server": "parts.kemerovo.online",
@@ -1201,11 +1211,6 @@
    "secret": "ee3c8522eb08f052da4a79f1735474340974686973746c652e7061706572746561706f742e636f6d"
   },
   {
-   "server": "Tide.kelpmoor.xyz",
-   "port": 443,
-   "secret": "ee5af56d14a5e30c77bcf240e6bb6975b6706574726f766963682e7275"
-  },
-  {
    "server": "tide.valencaroast.com",
    "port": 8443,
    "secret": "ee16c9da495be8fdc1a3b862cca8acd887746964652e76616c656e6361726f6173742e636f6d"
@@ -1291,6 +1296,11 @@
    "secret": "ee6ae8adf60187af83ce29aca6176506a577696e7465726461776e2e6272656e6b746563682e636f6d"
   },
   {
+   "server": "www.afusbansdkfi.info",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "www.mtp-roto.info",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMjdCQ"
@@ -1309,12 +1319,7 @@
    "server": "ykima.davay.click",
    "port": 443,
    "secret": "ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b"
-  },
-  {
-   "server": "yyfdchiyf.co.uk",
-   "port": 443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
   }
  ],
- "count": 263
+ "count": 264
 }
