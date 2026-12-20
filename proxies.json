@@ -31,6 +31,11 @@
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
+   "server": "185.19.40.108",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
    "server": "193.5.250.153",
    "port": 443,
    "secret": "b5d512deda6557a38b03e22b921bf062"
@@ -49,11 +54,6 @@
    "server": "194.120.230.40",
    "port": 443,
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
-  },
-  {
-   "server": "195.201.193.125",
-   "port": 443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
    "server": "217.60.252.225",
@@ -121,12 +121,12 @@
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
-   "server": "65.109.11.103",
+   "server": "65.109.147.39",
    "port": 443,
-   "secret": "dda67cd6add6276704167526bdea169979"
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
-   "server": "65.109.147.39",
+   "server": "65.109.98.231",
    "port": 443,
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
@@ -296,11 +296,6 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "94.237.5.204",
-   "port": 443,
-   "secret": "eee52cb5da0aa1b455398ca3d22b2bd07573332e616d617a6f6e6177732e636f6d"
-  },
-  {
    "server": "amber.brenktech.com",
    "port": 8443,
    "secret": "ee9f58ceb54a574a4997c3d06ae6ae3fa3616d6265722e6272656e6b746563682e636f6d"
@@ -456,11 +451,6 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "cedar.brenktech.com",
-   "port": 8443,
-   "secret": "eea0ab0c4fecabe69d1f332d42db7ebcdf63656461722e6272656e6b746563682e636f6d"
-  },
-  {
    "server": "cherry.brenktech.com",
    "port": 8443,
    "secret": "eea0ab0c4fecabe69d1f332d42db7ebcdf6368657272792e6272656e6b746563682e636f6d"
@@ -469,6 +459,11 @@
    "server": "cherrY.paperteapot.com",
    "port": 443,
    "secret": "eee13a3b48b7128c8f851c975cf595afd56368657272792e7061706572746561706f742e636f6d"
+  },
+  {
+   "server": "cherrystone.valencaroast.com",
+   "port": 8443,
+   "secret": "ee28ad95997c54e65abe7daf6b0fc9698863686572727973746f6e652e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "cloveR.silkgalaxy.click",
@@ -586,6 +581,16 @@
    "secret": "ee18d6f7408c9eaba7ad56afaa88c4de0c67616c6178792e76616c656e6361726f6173742e636f6d"
   },
   {
+   "server": "gingerfern.valencaroast.com",
+   "port": 8443,
+   "secret": "ee28ad95997c54e65abe7daf6b0fc9698867696e6765726665726e2e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "server": "gingerpetal.brenktech.com",
+   "port": 8443,
+   "secret": "ee01cb705ac16af09f9f3589641fa0560467696e676572706574616c2e6272656e6b746563682e636f6d"
+  },
+  {
    "server": "glademoon.kelpmoor.xyz",
    "port": 443,
    "secret": "eefc98fa5e7b3ea64e5a098c9563a80eed676c6164656d6f6f6e2e6b656c706d6f6f722e78797a"
@@ -596,9 +601,24 @@
    "secret": "ee695c0e4188358e4ebb6d7a489185f6a96d742e6772616d2e796f75"
   },
   {
+   "server": "harbor.valencaroast.com",
+   "port": 8443,
+   "secret": "ee28ad95997c54e65abe7daf6b0fc96988686172626f722e76616c656e6361726f6173742e636f6d"
+  },
+  {
    "server": "harvestlunar.valencaroast.com",
    "port": 8443,
    "secret": "ee18d6f7408c9eaba7ad56afaa88c4de0c686172766573746c756e61722e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "server": "haven.dornavolt.com",
+   "port": 8443,
+   "secret": "ee53ce4a3aa6e9ed665e3fe70723baced9686176656e2e646f726e61766f6c742e636f6d"
+  },
+  {
+   "server": "hazel.dornavolt.com",
+   "port": 8443,
+   "secret": "ee53ce4a3aa6e9ed665e3fe70723baced968617a656c2e646f726e61766f6c742e636f6d"
   },
   {
    "server": "heathhaven.dornavolt.com",
@@ -921,6 +941,11 @@
    "secret": "ee06300ec097115ce916c4bb9a148a395562726f777365722e79616e6465782e7275"
   },
   {
+   "server": "onyxfalcon.brenktech.com",
+   "port": 8443,
+   "secret": "ee01cb705ac16af09f9f3589641fa056046f6e797866616c636f6e2e6272656e6b746563682e636f6d"
+  },
+  {
    "server": "opalhorizOn.sorrelbay.xyz",
    "port": 443,
    "secret": "ee1bcb773581c1dda3ea34dea0705ac20b6f7a6f6e2e7275"
@@ -931,6 +956,11 @@
    "secret": "eeadd68ea1c8f82c30e2bedad311c4271c6f726269742e6272656e6b746563682e636f6d"
   },
   {
+   "server": "orbitdune.valencaroast.com",
+   "port": 8443,
+   "secret": "ee28ad95997c54e65abe7daf6b0fc969886f7262697464756e652e76616c656e6361726f6173742e636f6d"
+  },
+  {
    "server": "orChid.kelpmoor.xyz",
    "port": 8443,
    "secret": "ee1bcb773581c1dda3ea34dea0705ac20b62726f777365722e79616e6465782e7275"
@@ -939,6 +969,11 @@
    "server": "otter.sorrelbay.xyz",
    "port": 8443,
    "secret": "eefc98fa5e7b3ea64e5a098c9563a80eed6f747465722e736f7272656c6261792e78797a"
+  },
+  {
+   "server": "otterfern.brenktech.com",
+   "port": 8443,
+   "secret": "ee01cb705ac16af09f9f3589641fa056046f747465726665726e2e6272656e6b746563682e636f6d"
   },
   {
    "server": "parts.kemerovo.online",
@@ -969,6 +1004,11 @@
    "server": "pinebrook.paperteapot.com",
    "port": 8443,
    "secret": "ee0d26252934bc51c462b3ff58e0fe53ce70696e6562726f6f6b2e7061706572746561706f742e636f6d"
+  },
+  {
+   "server": "pinelake.paperteapot.com",
+   "port": 8443,
+   "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a170696e656c616b652e7061706572746561706f742e636f6d"
   },
   {
    "server": "pinemeadow.paperteapot.com",
@@ -1059,6 +1099,11 @@
    "server": "river.ostrelcraft.com",
    "port": 443,
    "secret": "ee0d26252934bc51c462b3ff58e0fe53ce72697665722e6f737472656c63726166742e636f6d"
+  },
+  {
+   "server": "river.ostrelcraft.com",
+   "port": 443,
+   "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a172697665722e6f737472656c63726166742e636f6d"
   },
   {
    "server": "river.ostrelcraft.com",
@@ -1156,14 +1201,14 @@
    "secret": "eea0ab0c4fecabe69d1f332d42db7ebcdf73746f6e6564726966742e6272656e6b746563682e636f6d"
   },
   {
+   "server": "storm.brenktech.com",
+   "port": 8443,
+   "secret": "ee01cb705ac16af09f9f3589641fa0560473746f726d2e6272656e6b746563682e636f6d"
+  },
+  {
    "server": "Strait-of-Hormuz.ir.bcsadwtgd.info.",
    "port": 7443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "sun.brenktech.com",
-   "port": 8443,
-   "secret": "eea0ab0c4fecabe69d1f332d42db7ebcdf73756e2e6272656e6b746563682e636f6d"
   },
   {
    "server": "sun.dornavolt.com",
@@ -1321,5 +1366,5 @@
    "secret": "ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b"
   }
  ],
- "count": 264
+ "count": 273
 }
