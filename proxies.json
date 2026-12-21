@@ -611,11 +611,6 @@
    "secret": "eefc98fa5e7b3ea64e5a098c9563a80eed676c6164656d6f6f6e2e6b656c706d6f6f722e78797a"
   },
   {
-   "server": "gram.blog",
-   "port": 853,
-   "secret": "ee695c0e4188358e4ebb6d7a489185f6a96d742e6772616d2e796f75"
-  },
-  {
    "server": "harbor.valencaroast.com",
    "port": 8443,
    "secret": "ee28ad95997c54e65abe7daf6b0fc96988686172626f722e76616c656e6361726f6173742e636f6d"
@@ -936,6 +931,11 @@
    "secret": "ee01cb705ac16af09f9f3589641fa056046f6e797866616c636f6e2e6272656e6b746563682e636f6d"
   },
   {
+   "server": "opalglade.brenktech.com",
+   "port": 8443,
+   "secret": "eed86dad42c8c59439f3bba221a381c6b26f70616c676c6164652e6272656e6b746563682e636f6d"
+  },
+  {
    "server": "opalhorizOn.sorrelbay.xyz",
    "port": 443,
    "secret": "ee1bcb773581c1dda3ea34dea0705ac20b6f7a6f6e2e7275"
@@ -1166,6 +1166,11 @@
    "secret": "ee83ea5cdece6c69c66f88fe2e71bd0b2c737461722e76616c656e6361726f6173742e636f6d"
   },
   {
+   "server": "starjade.brenktech.com",
+   "port": 8443,
+   "secret": "eed86dad42c8c59439f3bba221a381c6b2737461726a6164652e6272656e6b746563682e636f6d"
+  },
+  {
    "server": "static.b-telega.shop",
    "port": 443,
    "secret": "ee9a3f90be73d8392fd072f9860a2699de7374617469632e622d74656c6567612e73686f70"
@@ -1336,5 +1341,5 @@
    "secret": "ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b"
   }
  ],
- "count": 267
+ "count": 268
 }
