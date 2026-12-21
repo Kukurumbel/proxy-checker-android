@@ -1,96 +1,90 @@
 {
  "proxies": [
   {
-   "server": "mohsen.mci.abrdns.com",
+   "server": "144.31.148.11",
+   "port": 443,
+   "secret": "db047914d9f76a203ca9e2d3d78edd03",
+   "ping": 94
+  },
+  {
+   "server": "178.105.210.70",
    "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 153
-  },
-  {
-   "server": "185.19.40.108",
-   "port": 4455,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 154
-  },
-  {
-   "server": "tg.veter-vpn.click",
-   "port": 443,
-   "secret": "83e8079788d28caf7f76b88e295ba451",
-   "ping": 167
-  },
-  {
-   "server": "iphone.sincevidaokthen.co.uk",
-   "port": 443,
-   "secret": "6fad7a2d1f258d09a776c9242ff16872",
-   "ping": 169
-  },
-  {
-   "server": "roto.sincevidaokthen.co.uk",
-   "port": 443,
-   "secret": "fdd43249ee326ee78fc3d8e8fdb1f2e7",
-   "ping": 171
-  },
-  {
-   "server": "hide.sincevidaokthen.co.uk",
-   "port": 443,
-   "secret": "15b83ef5e77d275f178d060abf6abeca",
-   "ping": 172
-  },
-  {
-   "server": "bo0ji.co.uk.",
-   "port": 443,
-   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 174
-  },
-  {
-   "server": "broxy.saatchi.space",
-   "port": 443,
-   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 174
+   "secret": "104462821249bd7ac519130220c25d09",
+   "ping": 100
   },
   {
    "server": "pr.sincevidaokthen.co.uk",
    "port": 443,
    "secret": "ede6397df0e9f9e084513bc792cc4250",
-   "ping": 180
+   "ping": 105
   },
   {
-   "server": "Samecore.sincevidaokthen.co.uk",
+   "server": "roto.sincevidaokthen.co.uk",
    "port": 443,
-   "secret": "ca2a359591ad2004613c455c1f4d8d90",
-   "ping": 182
+   "secret": "fdd43249ee326ee78fc3d8e8fdb1f2e7",
+   "ping": 109
   },
   {
-   "server": "pr.6ml.ir",
+   "server": "bo0ji.co.uk.",
    "port": 443,
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 273
+   "ping": 111
+  },
+  {
+   "server": "185.19.40.108",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 124
+  },
+  {
+   "server": "broxy.saatchi.space",
+   "port": 443,
+   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+   "ping": 124
+  },
+  {
+   "server": "hide.sincevidaokthen.co.uk",
+   "port": 443,
+   "secret": "15b83ef5e77d275f178d060abf6abeca",
+   "ping": 127
   },
   {
    "server": "tg2.x6.homes",
    "port": 7443,
    "secret": "876b09f14db7c91c7db1989c38661f49",
-   "ping": 335
+   "ping": 127
   },
   {
-   "server": "my.1py.ir",
+   "server": "iphone.sincevidaokthen.co.uk",
    "port": 443,
-   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 349
+   "secret": "6fad7a2d1f258d09a776c9242ff16872",
+   "ping": 130
   },
   {
-   "server": "unrestrict.online",
-   "port": 8443,
-   "secret": "4b6ff2f33b66b7f6e384bf77d9f9c030",
-   "ping": 373
+   "server": "tg.veter-vpn.click",
+   "port": 443,
+   "secret": "83e8079788d28caf7f76b88e295ba451",
+   "ping": 146
   },
   {
    "server": "Melli.sincevidaokthen.co.uk",
    "port": 8443,
    "secret": "838619267a919dacbdef5e65f34a1043",
-   "ping": 537
+   "ping": 178
+  },
+  {
+   "server": "pr.6ml.ir",
+   "port": 443,
+   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+   "ping": 436
+  },
+  {
+   "server": "my.1py.ir",
+   "port": 443,
+   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+   "ping": 519
   }
  ],
- "count": 15,
- "checked": 268
+ "count": 14,
+ "checked": 263
 }
