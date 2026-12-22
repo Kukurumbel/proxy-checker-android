@@ -298,11 +298,6 @@
   {
    "server": "amber.dornavolt.com",
    "port": 8443,
-   "secret": "ee3594e6131ded81a08d2db4656f796555616d6265722e646f726e61766f6c742e636f6d"
-  },
-  {
-   "server": "amber.dornavolt.com",
-   "port": 8443,
    "secret": "eeacef3237ee0e341cde2b41542daced31616d6265722e646f726e61766f6c742e636f6d"
   },
   {
@@ -343,11 +338,6 @@
   {
    "server": "autumn.dornavolt.com",
    "port": 8443,
-   "secret": "ee3594e6131ded81a08d2db4656f796555617574756d6e2e646f726e61766f6c742e636f6d"
-  },
-  {
-   "server": "autumn.dornavolt.com",
-   "port": 8443,
    "secret": "eeacef3237ee0e341cde2b41542daced31617574756d6e2e646f726e61766f6c742e636f6d"
   },
   {
@@ -359,11 +349,6 @@
    "server": "azure.valencaroast.com",
    "port": 8443,
    "secret": "ee18d6f7408c9eaba7ad56afaa88c4de0c617a7572652e76616c656e6361726f6173742e636f6d"
-  },
-  {
-   "server": "azure.valencaroast.com",
-   "port": 8443,
-   "secret": "ee375ea1c51c7006b9c3276f31e9f792b2617a7572652e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "azure.valencaroast.com",
@@ -559,11 +544,6 @@
    "server": "embercrystal.valencaroast.com",
    "port": 8443,
    "secret": "ee18d6f7408c9eaba7ad56afaa88c4de0c656d6265726372797374616c2e76616c656e6361726f6173742e636f6d"
-  },
-  {
-   "server": "embercrystal.valencaroast.com",
-   "port": 8443,
-   "secret": "ee375ea1c51c7006b9c3276f31e9f792b2656d6265726372797374616c2e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "embercrystal.valencaroast.com",
@@ -789,11 +769,6 @@
    "server": "max.donttouchmeon.com",
    "port": 2053,
    "secret": "ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d"
-  },
-  {
-   "server": "max.fastprx.top",
-   "port": 443,
-   "secret": "eecfa453767a4b15622b61914eced57051706574726f766963682e7275"
   },
   {
    "server": "max.kimt.click",
@@ -1316,11 +1291,6 @@
    "secret": "ee6ae8adf60187af83ce29aca6176506a577696e7465726461776e2e6272656e6b746563682e636f6d"
   },
   {
-   "server": "www.afusbansdkfi.info",
-   "port": 7443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "www.afusbansdkfi.info.",
    "port": 8081,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
@@ -1356,5 +1326,5 @@
    "secret": "ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b"
   }
  ],
- "count": 271
+ "count": 265
 }
