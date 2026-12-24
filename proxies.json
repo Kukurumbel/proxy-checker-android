@@ -11,6 +11,11 @@
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
+   "server": "168.119.142.46",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
    "server": "178.105.210.70",
    "port": 8443,
    "secret": "104462821249bd7ac519130220c25d09"
@@ -53,6 +58,16 @@
   {
    "server": "62.60.223.10",
    "port": 8080,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "62.60.223.105",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "62.60.223.125",
+   "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
@@ -116,6 +131,11 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
+   "server": "62.60.223.80",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "65.109.106.179",
    "port": 443,
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
@@ -136,6 +156,11 @@
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
+   "server": "65.21.227.200",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
    "server": "65.21.227.204",
    "port": 443,
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
@@ -151,12 +176,22 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
+   "server": "85.133.196.105",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "85.133.196.11",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
    "server": "85.133.196.12",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "85.133.196.125",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
@@ -216,7 +251,7 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "85.133.219.14",
+   "server": "85.133.196.85",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
@@ -236,6 +271,11 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
+   "server": "85.133.219.18",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "85.133.219.34",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
@@ -246,7 +286,17 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
+   "server": "85.133.219.38",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "85.133.219.40",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "85.133.219.41",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
@@ -301,6 +351,11 @@
    "secret": "eee09f46368021f91b92ad3dea14c7ac896164312e617269786f2e73686f70"
   },
   {
+   "server": "aldermeadow.brenktech.com",
+   "port": 8443,
+   "secret": "ee54dfb7a5854011f39c784a830829be68616c6465726d6561646f772e6272656e6b746563682e636f6d"
+  },
+  {
    "server": "alderridge.brenktech.com",
    "port": 8443,
    "secret": "eee3c6c602fd02398dae83e20af80c7bc1616c64657272696467652e6272656e6b746563682e636f6d"
@@ -311,9 +366,9 @@
    "secret": "eeef8977bfcab84465b324fadc0fd99bd8616c64657272696467652e6272656e6b746563682e636f6d"
   },
   {
-   "server": "amber.brenktech.com",
+   "server": "amberdawn.brenktech.com",
    "port": 8443,
-   "secret": "ee9f58ceb54a574a4997c3d06ae6ae3fa3616d6265722e6272656e6b746563682e636f6d"
+   "secret": "ee54dfb7a5854011f39c784a830829be68616d6265726461776e2e6272656e6b746563682e636f6d"
   },
   {
    "server": "anchorpolar.brenktech.com",
@@ -321,19 +376,14 @@
    "secret": "ee4221a81a2d7e2b542772a118adcd18e9616e63686f72706f6c61722e6272656e6b746563682e636f6d"
   },
   {
-   "server": "anchorpolar.brenktech.com",
-   "port": 8443,
-   "secret": "ee801b67c6a7ac77c031e32ba25b838100616e63686f72706f6c61722e6272656e6b746563682e636f6d"
-  },
-  {
    "server": "apple.brenktech.com",
    "port": 8443,
    "secret": "ee4221a81a2d7e2b542772a118adcd18e96170706c652e6272656e6b746563682e636f6d"
   },
   {
-   "server": "apple.brenktech.com",
+   "server": "ash.tarvenlogic.com",
    "port": 8443,
-   "secret": "ee801b67c6a7ac77c031e32ba25b8381006170706c652e6272656e6b746563682e636f6d"
+   "secret": "ee54dfb7a5854011f39c784a830829be686173682e74617276656e6c6f6769632e636f6d"
   },
   {
    "server": "aurora.brenktech.com",
@@ -348,12 +398,12 @@
   {
    "server": "azure.valencaroast.com",
    "port": 8443,
-   "secret": "ee18d6f7408c9eaba7ad56afaa88c4de0c617a7572652e76616c656e6361726f6173742e636f6d"
+   "secret": "eec8c59c69280e0bb57e5f4e90cbf7c876617a7572652e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "azure.valencaroast.com",
    "port": 8443,
-   "secret": "eec8c59c69280e0bb57e5f4e90cbf7c876617a7572652e76616c656e6361726f6173742e636f6d"
+   "secret": "eeed1b5072b35c3f702548d837efff3b6c617a7572652e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "b-telega.shop",
@@ -364,11 +414,6 @@
    "server": "barsik.subaru-volga.com",
    "port": 443,
    "secret": "ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c"
-  },
-  {
-   "server": "basIL.kelpmoor.xyz",
-   "port": 8443,
-   "secret": "eeca539d6c7694dcc6e2550286024a9617617669746f2e7275"
   },
   {
    "server": "bayhaven.valencaroast.com",
@@ -404,6 +449,11 @@
    "server": "birch.valencaroast.com",
    "port": 8443,
    "secret": "eea8652a7b4f9ab0f8cc63e41736465f0f62697263682e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "server": "blossomdune.brenktech.com",
+   "port": 8443,
+   "secret": "ee54dfb7a5854011f39c784a830829be68626c6f73736f6d64756e652e6272656e6b746563682e636f6d"
   },
   {
    "server": "bo0ji.co.uk.",
@@ -506,11 +556,6 @@
    "secret": "eecac99ecf849825c59b9dcad58c449cd8636f6d6574736167652e6272656e6b746563682e636f6d"
   },
   {
-   "server": "cosmos.brenktech.com",
-   "port": 8443,
-   "secret": "ee9f58ceb54a574a4997c3d06ae6ae3fa3636f736d6f732e6272656e6b746563682e636f6d"
-  },
-  {
    "server": "cotton.brenktech.com",
    "port": 8443,
    "secret": "ee5f9acd8b0cc448c42829dff982efd49c636f74746f6e2e6272656e6b746563682e636f6d"
@@ -519,11 +564,6 @@
    "server": "crestmIsT.velvetwindow.cc",
    "port": 8443,
    "secret": "eeaf7f6f53296502f28927ec2998b1e69363726573746d6973742e76656c76657477696e646f772e6363"
-  },
-  {
-   "server": "dEW.sorrelbay.xyz",
-   "port": 8443,
-   "secret": "eeca539d6c7694dcc6e2550286024a9617617669746f2e7275"
   },
   {
    "server": "dns.speed-benz.co.uk",
@@ -553,12 +593,12 @@
   {
    "server": "embercrystal.valencaroast.com",
    "port": 8443,
-   "secret": "ee18d6f7408c9eaba7ad56afaa88c4de0c656d6265726372797374616c2e76616c656e6361726f6173742e636f6d"
+   "secret": "eec8c59c69280e0bb57e5f4e90cbf7c876656d6265726372797374616c2e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "embercrystal.valencaroast.com",
    "port": 8443,
-   "secret": "eec8c59c69280e0bb57e5f4e90cbf7c876656d6265726372797374616c2e76616c656e6361726f6173742e636f6d"
+   "secret": "eeed1b5072b35c3f702548d837efff3b6c656d6265726372797374616c2e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "exiscos.co.uk.",
@@ -589,11 +629,6 @@
    "server": "freeconnect.lol",
    "port": 443,
    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
-  },
-  {
-   "server": "frostEmber.ashwren.xyz",
-   "port": 443,
-   "secret": "eeca539d6c7694dcc6e2550286024a9617786170692e6f7a6f6e2e7275"
   },
   {
    "server": "gingerfern.valencaroast.com",
@@ -649,6 +684,11 @@
    "server": "hollowbeacon.valencaroast.com",
    "port": 8443,
    "secret": "eea7ec724379e500245d253e3dd4ad59b7686f6c6c6f77626561636f6e2e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "server": "horizonivory.valencaroast.com",
+   "port": 8443,
+   "secret": "eeed1b5072b35c3f702548d837efff3b6c686f72697a6f6e69766f72792e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "im.dumaniltd.co.uk",
@@ -829,6 +869,11 @@
    "server": "mobile.prxtg.top",
    "port": 443,
    "secret": "ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70"
+  },
+  {
+   "server": "mossgalaxy.valencaroast.com",
+   "port": 8443,
+   "secret": "eeed1b5072b35c3f702548d837efff3b6c6d6f737367616c6178792e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "musicdaryaei.ir",
@@ -1216,11 +1261,6 @@
    "secret": "ee40f777d1f3aefb14e1af4f7b464571467732622e73696c6b67616c6178792e636c69636b"
   },
   {
-   "server": "wavegingeR.ashwren.xyz",
-   "port": 443,
-   "secret": "eeca539d6c7694dcc6e2550286024a96176f7a6f6e2e7275"
-  },
-  {
    "server": "web.mtp-roto.info",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMjdCQ"
@@ -1276,5 +1316,5 @@
    "secret": "ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b"
   }
  ],
- "count": 255
+ "count": 263
 }
