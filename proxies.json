@@ -1,6 +1,11 @@
 {
  "proxies": [
   {
+   "server": "135.181.74.183",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
    "server": "144.31.148.11",
    "port": 443,
    "secret": "db047914d9f76a203ca9e2d3d78edd03"
@@ -256,11 +261,6 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "85.133.219.15",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "85.133.219.16",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
@@ -336,6 +336,11 @@
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
+   "server": "94.183.203.127",
+   "port": 443,
+   "secret": "8ab657a7dc20c566dec2da8c37fca122"
+  },
+  {
    "server": "95.217.193.214",
    "port": 443,
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
@@ -374,6 +379,11 @@
    "server": "anchorpolar.brenktech.com",
    "port": 8443,
    "secret": "ee4221a81a2d7e2b542772a118adcd18e9616e63686f72706f6c61722e6272656e6b746563682e636f6d"
+  },
+  {
+   "server": "api.my-miner.info.",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMjdCQ"
   },
   {
    "server": "apple.brenktech.com",
@@ -676,16 +686,6 @@
    "secret": "15b83ef5e77d275f178d060abf6abeca"
   },
   {
-   "server": "hollow.valencaroast.com",
-   "port": 8443,
-   "secret": "eea7ec724379e500245d253e3dd4ad59b7686f6c6c6f772e76616c656e6361726f6173742e636f6d"
-  },
-  {
-   "server": "hollowbeacon.valencaroast.com",
-   "port": 8443,
-   "secret": "eea7ec724379e500245d253e3dd4ad59b7686f6c6c6f77626561636f6e2e76616c656e6361726f6173742e636f6d"
-  },
-  {
    "server": "horizonivory.valencaroast.com",
    "port": 8443,
    "secret": "eeed1b5072b35c3f702548d837efff3b6c686f72697a6f6e69766f72792e76616c656e6361726f6173742e636f6d"
@@ -704,11 +704,6 @@
    "server": "ir.closcloud.co.uk",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "ivory.valencaroast.com",
-   "port": 8443,
-   "secret": "eea7ec724379e500245d253e3dd4ad59b769766f72792e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "jade.valencaroast.com",
@@ -826,11 +821,6 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "mist.ostrelcraft.com",
-   "port": 8443,
-   "secret": "eee8fbd90e305d245c751fd708c9c21c5b6d6973742e6f737472656c63726166742e636f6d"
-  },
-  {
    "server": "mist.tarvenlogic.com",
    "port": 8443,
    "secret": "eee3c6c602fd02398dae83e20af80c7bc16d6973742e74617276656e6c6f6769632e636f6d"
@@ -921,11 +911,6 @@
    "secret": "ee930f828335e7d5b9230f423732a514826f6365616e7361696c2e76616c656e6361726f6173742e636f6d"
   },
   {
-   "server": "olivefable.brenktech.com",
-   "port": 8443,
-   "secret": "ee9f58ceb54a574a4997c3d06ae6ae3fa36f6c6976656661626c652e6272656e6b746563682e636f6d"
-  },
-  {
    "server": "one.horizon555.co.uk",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -1006,11 +991,6 @@
    "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a170696e65706174682e7061706572746561706f742e636f6d"
   },
   {
-   "server": "pineridge.paperteapot.com",
-   "port": 443,
-   "secret": "eee8fbd90e305d245c751fd708c9c21c5b70696e6572696467652e7061706572746561706f742e636f6d"
-  },
-  {
    "server": "pixeltide.valencaroast.com",
    "port": 8443,
    "secret": "eeb5bd36cb7abe6524248679a648c2fdbc706978656c746964652e76616c656e6361726f6173742e636f6d"
@@ -1061,11 +1041,6 @@
    "secret": "7gXPjhZPkm9KZkskBNJ2odZwcm94eS5uaXp5YS5jbHVi"
   },
   {
-   "server": "puot.mozitop.co.uk",
-   "port": 8443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "riDgejade.velvetwindow.cc",
    "port": 8443,
    "secret": "ee0fd5544857ba417360eaa1abb679372f72696467656a6164652e76656c76657477696e646f772e6363"
@@ -1094,11 +1069,6 @@
    "server": "river.ostrelcraft.com",
    "port": 8443,
    "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a172697665722e6f737472656c63726166742e636f6d"
-  },
-  {
-   "server": "rknfuck.xyz",
-   "port": 443,
-   "secret": "ee161db580ef865fff4353fa3716a88fce726b6e6675636b2e78797a"
   },
   {
    "server": "robin.brenktech.com",
@@ -1144,11 +1114,6 @@
    "server": "sky.dornavolt.com",
    "port": 8443,
    "secret": "ee6c84985905d9392c3aaac168ce73501c736b792e646f726e61766f6c742e636f6d"
-  },
-  {
-   "server": "sparkwillow.valencaroast.com",
-   "port": 8443,
-   "secret": "eea7ec724379e500245d253e3dd4ad59b7737061726b77696c6c6f772e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "Speed-speed.co.uk.",
@@ -1231,11 +1196,6 @@
    "secret": "ee930f828335e7d5b9230f423732a51482747261696c7175696c6c2e76616c656e6361726f6173742e636f6d"
   },
   {
-   "server": "tulippalm.brenktech.com",
-   "port": 8443,
-   "secret": "ee9f58ceb54a574a4997c3d06ae6ae3fa374756c697070616c6d2e6272656e6b746563682e636f6d"
-  },
-  {
    "server": "ultraproxy.shop",
    "port": 443,
    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
@@ -1316,5 +1276,5 @@
    "secret": "ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b"
   }
  ],
- "count": 263
+ "count": 255
 }
