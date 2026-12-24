@@ -391,6 +391,11 @@
    "secret": "ee4221a81a2d7e2b542772a118adcd18e96170706c652e6272656e6b746563682e636f6d"
   },
   {
+   "server": "Ariobarzanes.ir.igakwvwa.info.",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "ash.tarvenlogic.com",
    "port": 8443,
    "secret": "ee54dfb7a5854011f39c784a830829be686173682e74617276656e6c6f6769632e636f6d"
@@ -719,6 +724,11 @@
    "server": "juniper.dornavolt.com",
    "port": 8443,
    "secret": "ee1824afb26d32c106f78924c784be840d6a756e697065722e646f726e61766f6c742e636f6d"
+  },
+  {
+   "server": "k7.prxtg.top",
+   "port": 8443,
+   "secret": "eeeda93dfc1ee9042481314271b1b3f53f6b372e70727874672e746f70"
   },
   {
    "server": "kima.rabotaet.online",
@@ -1196,6 +1206,11 @@
    "secret": "ee930f828335e7d5b9230f423732a51482747261696c7175696c6c2e76616c656e6361726f6173742e636f6d"
   },
   {
+   "server": "tvoi.click",
+   "port": 443,
+   "secret": "eea83df4f3734cf67efb5ede2d0810360274766f692e636c69636b"
+  },
+  {
    "server": "ultraproxy.shop",
    "port": 443,
    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
@@ -1209,6 +1224,11 @@
    "server": "ving.mozitop.co.uk",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "vseti.cfd",
+   "port": 443,
+   "secret": "ee477ff2073ee3ff9f8e40b7719a21dfb076736574692e636664"
   },
   {
    "server": "w2a.silkgalaxy.click",
@@ -1276,5 +1296,5 @@
    "secret": "ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b"
   }
  ],
- "count": 255
+ "count": 259
 }
