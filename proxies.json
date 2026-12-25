@@ -396,6 +396,11 @@
    "secret": "ee4221a81a2d7e2b542772a118adcd18e96170706c652e6272656e6b746563682e636f6d"
   },
   {
+   "server": "arash-kamangir.ir.igakwvwa.info.",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "Ariobarzanes.ir.igakwvwa.info.",
    "port": 7443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -414,11 +419,6 @@
    "server": "awd.subaru-volga.com",
    "port": 443,
    "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
-  },
-  {
-   "server": "azure.valencaroast.com",
-   "port": 8443,
-   "secret": "eec8c59c69280e0bb57e5f4e90cbf7c876617a7572652e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "azure.valencaroast.com",
@@ -629,11 +629,6 @@
    "server": "edgespindle.org",
    "port": 443,
    "secret": "eebec6acb2a5464709485d7cbeedd8612b686f66662e7275"
-  },
-  {
-   "server": "embercrystal.valencaroast.com",
-   "port": 8443,
-   "secret": "eec8c59c69280e0bb57e5f4e90cbf7c876656d6265726372797374616c2e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "embercrystal.valencaroast.com",
@@ -1004,6 +999,11 @@
    "server": "polarspruce.valencaroast.com",
    "port": 8443,
    "secret": "ee930f828335e7d5b9230f423732a51482706f6c61727370727563652e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "server": "pooriyaye-vali.ir.igakwvwa.info,",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
    "server": "Pooriyaye-vali.ir.igakwvwa.info.",
