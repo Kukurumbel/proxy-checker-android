@@ -41,6 +41,11 @@
    "secret": "dd104462821249bd7ac519130220c25d09"
   },
   {
+   "server": "194.120.230.120",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
    "server": "2.28.74.20",
    "port": 443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -266,6 +271,21 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
+   "server": "85.133.219.10",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "85.133.219.120",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "85.133.219.130",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "85.133.219.16",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
@@ -321,12 +341,12 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "85.133.219.45",
+   "server": "85.133.219.47",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "85.133.219.47",
+   "server": "85.133.219.48",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
@@ -581,11 +601,6 @@
    "secret": "eee3c6c602fd02398dae83e20af80c7bc16369747275732e6272656e6b746563682e636f6d"
   },
   {
-   "server": "cloveR.silkgalaxy.click",
-   "port": 443,
-   "secret": "ee3c8522eb08f052da4a79f17354743409636c6f7665722e73696c6b67616c6178792e636c69636b"
-  },
-  {
    "server": "cobaltflora.dornavolt.com",
    "port": 8443,
    "secret": "ee871ae1e69f028a16ddc3d46a230c4831636f62616c74666c6f72612e646f726e61766f6c742e636f6d"
@@ -594,11 +609,6 @@
    "server": "cometsage.brenktech.com",
    "port": 8443,
    "secret": "eecac99ecf849825c59b9dcad58c449cd8636f6d6574736167652e6272656e6b746563682e636f6d"
-  },
-  {
-   "server": "cotton.brenktech.com",
-   "port": 8443,
-   "secret": "ee5f9acd8b0cc448c42829dff982efd49c636f74746f6e2e6272656e6b746563682e636f6d"
   },
   {
    "server": "crestmIsT.velvetwindow.cc",
@@ -936,11 +946,6 @@
    "secret": "eeb0e34b2c1bef72ac06b44351571b978e6f6e6c696e652e70727874672e746f70"
   },
   {
-   "server": "onyxfalcon.brenktech.com",
-   "port": 8443,
-   "secret": "ee01cb705ac16af09f9f3589641fa056046f6e797866616c636f6e2e6272656e6b746563682e636f6d"
-  },
-  {
    "server": "opalglade.brenktech.com",
    "port": 8443,
    "secret": "eed86dad42c8c59439f3bba221a381c6b26f70616c676c6164652e6272656e6b746563682e636f6d"
@@ -954,11 +959,6 @@
    "server": "ordERs.cedarbakes.com",
    "port": 8443,
    "secret": "ee043f83af69788e6f32fbfc6b678b86de6f616b2e74617276656e6c6f6769632e636f6d"
-  },
-  {
-   "server": "otterfern.brenktech.com",
-   "port": 8443,
-   "secret": "ee01cb705ac16af09f9f3589641fa056046f747465726665726e2e6272656e6b746563682e636f6d"
   },
   {
    "server": "parts.kemerovo.online",
@@ -1016,11 +1016,6 @@
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
   },
   {
-   "server": "pr.sincevidaokthen.co.uk",
-   "port": 443,
-   "secret": "ede6397df0e9f9e084513bc792cc4250"
-  },
-  {
    "server": "premium.speed-benz.co.uk",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -1044,11 +1039,6 @@
    "server": "riDgejade.velvetwindow.cc",
    "port": 8443,
    "secret": "ee0fd5544857ba417360eaa1abb679372f72696467656a6164652e76656c76657477696e646f772e6363"
-  },
-  {
-   "server": "ridgethunder.brenktech.com",
-   "port": 8443,
-   "secret": "ee5f9acd8b0cc448c42829dff982efd49c72696467657468756e6465722e6272656e6b746563682e636f6d"
   },
   {
    "server": "river.dornavolt.com",
@@ -1181,11 +1171,6 @@
    "secret": "ee9640d98ca01722207589559f2a82a4967467312e6368616476706e2e73686f70"
   },
   {
-   "server": "thiSTle.paperteapot.com",
-   "port": 8443,
-   "secret": "ee3c8522eb08f052da4a79f1735474340974686973746c652e7061706572746561706f742e636f6d"
-  },
-  {
    "server": "top.fastprx.top",
    "port": 443,
    "secret": "ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275"
@@ -1291,5 +1276,5 @@
    "secret": "ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b"
   }
  ],
- "count": 258
+ "count": 255
 }
