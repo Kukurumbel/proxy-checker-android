@@ -6,6 +6,21 @@
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
+   "server": "138.199.196.8",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "server": "138.199.216.233",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "server": "138.199.220.230",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
    "server": "144.31.148.11",
    "port": 443,
    "secret": "db047914d9f76a203ca9e2d3d78edd03"
@@ -84,6 +99,11 @@
    "server": "4x4.subaru-volga.com",
    "port": 443,
    "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
+  },
+  {
+   "server": "5-222-160-76.nip.io",
+   "port": 443,
+   "secret": "eecb611365899bff3c03047be9d167394d352d3232322d3136302d37362e6e69702e696f"
   },
   {
    "server": "62.60.223.10",
@@ -521,9 +541,19 @@
    "secret": "ee40f7bd6cd4fa5e3658f1b056776bee596d69737472696467652e76616c656e6361726f6173742e636f6d"
   },
   {
+   "server": "cAkeS.cedarbakes.com",
+   "port": 8443,
+   "secret": "eedbd5bef60e6d051f2b71cc546fa82ed06f616b2e74617276656e6c6f6769632e636f6d"
+  },
+  {
    "server": "cataLog.tamarwood.com",
    "port": 8443,
    "secret": "ee043f83af69788e6f32fbfc6b678b86de616c646572706174682e6272656e6b746563682e636f6d"
+  },
+  {
+   "server": "catAlog.tamarwood.com",
+   "port": 8443,
+   "secret": "eedbd5bef60e6d051f2b71cc546fa82ed0616c646572706174682e6272656e6b746563682e636f6d"
   },
   {
    "server": "ccc.horizon555.co.uk",
@@ -996,11 +1026,6 @@
    "secret": "7gXPjhZPkm9KZkskBNJ2odZwcm94eS5uaXp5YS5jbHVi"
   },
   {
-   "server": "riDgejade.velvetwindow.cc",
-   "port": 8443,
-   "secret": "ee0fd5544857ba417360eaa1abb679372f72696467656a6164652e76656c76657477696e646f772e6363"
-  },
-  {
    "server": "river.ostrelcraft.com",
    "port": 443,
    "secret": "ee0d26252934bc51c462b3ff58e0fe53ce72697665722e6f737472656c63726166742e636f6d"
@@ -1171,11 +1196,6 @@
    "secret": "EERighJJvXrFGRMCIMjdCQ"
   },
   {
-   "server": "wintER.heronglade.space",
-   "port": 443,
-   "secret": "ee0fd5544857ba417360eaa1abb679372f77696e7465722e6865726f6e676c6164652e7370616365"
-  },
-  {
    "server": "www.mtp-roto.info",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMjdCQ"
@@ -1196,5 +1216,5 @@
    "secret": "ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70"
   }
  ],
- "count": 239
+ "count": 243
 }
