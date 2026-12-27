@@ -851,11 +851,6 @@
    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
   },
   {
-   "server": "Melli.sincevidaokthen.co.uk",
-   "port": 8443,
-   "secret": "838619267a919dacbdef5e65f34a1043"
-  },
-  {
    "server": "meNu.cedarbakes.com",
    "port": 8443,
    "secret": "ee5a456b6f1e0fe215d03fe8e5309b348d6f616b2e74617276656e6c6f6769632e636f6d"
@@ -1086,11 +1081,6 @@
    "secret": "eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275"
   },
   {
-   "server": "silver.valencaroast.com",
-   "port": 8443,
-   "secret": "ee83ea5cdece6c69c66f88fe2e71bd0b2c73696c7665722e76616c656e6361726f6173742e636f6d"
-  },
-  {
    "server": "silverslate.dornavolt.com",
    "port": 8443,
    "secret": "ee1824afb26d32c106f78924c784be840d73696c766572736c6174652e646f726e61766f6c742e636f6d"
@@ -1109,11 +1099,6 @@
    "server": "speed.runserver.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "star.valencaroast.com",
-   "port": 8443,
-   "secret": "ee83ea5cdece6c69c66f88fe2e71bd0b2c737461722e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "starjade.brenktech.com",
@@ -1261,5 +1246,5 @@
    "secret": "ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70"
   }
  ],
- "count": 252
+ "count": 249
 }
