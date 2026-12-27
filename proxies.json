@@ -56,6 +56,11 @@
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
+   "server": "194.120.230.40",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
    "server": "2.28.74.20",
    "port": 443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -176,11 +181,6 @@
    "secret": "dd104462821249bd7ac519130220c25d09"
   },
   {
-   "server": "65.109.98.231",
-   "port": 443,
-   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
-  },
-  {
    "server": "65.21.227.200",
    "port": 443,
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
@@ -236,16 +236,6 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "85.133.196.25",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "85.133.196.30",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "85.133.196.35",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
@@ -297,6 +287,11 @@
   },
   {
    "server": "85.133.219.10",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "85.133.219.112",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
@@ -399,11 +394,6 @@
    "server": "aldermeadow.brenktech.com",
    "port": 8443,
    "secret": "ee54dfb7a5854011f39c784a830829be68616c6465726d6561646f772e6272656e6b746563682e636f6d"
-  },
-  {
-   "server": "alderridge.brenktech.com",
-   "port": 8443,
-   "secret": "eee3c6c602fd02398dae83e20af80c7bc1616c64657272696467652e6272656e6b746563682e636f6d"
   },
   {
    "server": "alderridge.brenktech.com",
@@ -606,11 +596,6 @@
    "secret": "eebd3a46a0ceff4894e2a14c9b28743dbd6f616b2e74617276656e6c6f6769632e636f6d"
   },
   {
-   "server": "citrus.brenktech.com",
-   "port": 8443,
-   "secret": "eee3c6c602fd02398dae83e20af80c7bc16369747275732e6272656e6b746563682e636f6d"
-  },
-  {
    "server": "cobaltflora.dornavolt.com",
    "port": 8443,
    "secret": "ee871ae1e69f028a16ddc3d46a230c4831636f62616c74666c6f72612e646f726e61766f6c742e636f6d"
@@ -666,11 +651,6 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "falcon.brenktech.com",
-   "port": 8443,
-   "secret": "eee3c6c602fd02398dae83e20af80c7bc166616c636f6e2e6272656e6b746563682e636f6d"
-  },
-  {
    "server": "figflora.brenktech.com",
    "port": 8443,
    "secret": "eed5333365c13229e0cc6430700259fb16666967666c6f72612e6272656e6b746563682e636f6d"
@@ -699,6 +679,11 @@
    "server": "grove.valencaroast.com",
    "port": 8443,
    "secret": "ee266a7867d90561f739e46dac9d0960ed67726f76652e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "server": "HarboRkiln.com",
+   "port": 8443,
+   "secret": "ee66d1339c057c608b2af321daef9ce65962617972696467652e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "haven.dornavolt.com",
@@ -861,11 +846,6 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "mist.tarvenlogic.com",
-   "port": 8443,
-   "secret": "eee3c6c602fd02398dae83e20af80c7bc16d6973742e74617276656e6c6f6769632e636f6d"
-  },
-  {
    "server": "misthaven.valencaroast.com",
    "port": 8443,
    "secret": "eed242117f265be868ba9e8d247750b9626d697374686176656e2e76616c656e6361726f6173742e636f6d"
@@ -949,6 +929,11 @@
    "server": "opalglade.brenktech.com",
    "port": 8443,
    "secret": "eed86dad42c8c59439f3bba221a381c6b26f70616c676c6164652e6272656e6b746563682e636f6d"
+  },
+  {
+   "server": "orchardloAf.com",
+   "port": 8443,
+   "secret": "ee66d1339c057c608b2af321daef9ce6596d69737472696467652e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "ordERs.cedarbakes.com",
@@ -1246,5 +1231,5 @@
    "secret": "ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70"
   }
  ],
- "count": 249
+ "count": 246
 }
