@@ -216,22 +216,7 @@
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
-   "server": "85.133.196.10",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "85.133.196.105",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "85.133.196.11",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "85.133.196.12",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
@@ -247,11 +232,6 @@
   },
   {
    "server": "85.133.196.150",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "85.133.196.18",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
@@ -456,11 +436,6 @@
    "secret": "ee54dfb7a5854011f39c784a830829be686173682e74617276656e6c6f6769632e636f6d"
   },
   {
-   "server": "aurora.brenktech.com",
-   "port": 8443,
-   "secret": "eeef8977bfcab84465b324fadc0fd99bd86175726f72612e6272656e6b746563682e636f6d"
-  },
-  {
    "server": "awd.subaru-volga.com",
    "port": 443,
    "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
@@ -646,11 +621,6 @@
    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
   },
   {
-   "server": "download.antenna-mzt.live",
-   "port": 443,
-   "secret": "ee1c6761642b274970692424d6ee5dc05e646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665"
-  },
-  {
    "server": "e3fand.fesgheli.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -759,11 +729,6 @@
    "server": "jhndoes.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "juniper.dornavolt.com",
-   "port": 8443,
-   "secret": "ee1824afb26d32c106f78924c784be840d6a756e697065722e646f726e61766f6c742e636f6d"
   },
   {
    "server": "k7.prxtg.top",
@@ -886,6 +851,11 @@
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
   },
   {
+   "server": "nfe77a9.lumenpost.top",
+   "port": 443,
+   "secret": "ee6c242ba3274ba3f2d0734adc9f84b07c6d2e6c756d656e706f73742e746f70"
+  },
+  {
    "server": "nocloudnew.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -966,11 +936,6 @@
    "secret": "ee6c11739d793b35cf4fedeec7564dbd14706562626c652e646f726e61766f6c742e636f6d"
   },
   {
-   "server": "petalamber.valencaroast.com",
-   "port": 8443,
-   "secret": "ee375ea1c51c7006b9c3276f31e9f792b2706574616c616d6265722e76616c656e6361726f6173742e636f6d"
-  },
-  {
    "server": "pinebrook.paperteapot.com",
    "port": 8443,
    "secret": "ee0d26252934bc51c462b3ff58e0fe53ce70696e6562726f6f6b2e7061706572746561706f742e636f6d"
@@ -984,11 +949,6 @@
    "server": "pixeltide.valencaroast.com",
    "port": 8443,
    "secret": "eeb5bd36cb7abe6524248679a648c2fdbc706978656c746964652e76616c656e6361726f6173742e636f6d"
-  },
-  {
-   "server": "polarspruce.valencaroast.com",
-   "port": 8443,
-   "secret": "ee930f828335e7d5b9230f423732a51482706f6c61727370727563652e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "pooriyaye-vali.ir.igakwvwa.info,",
@@ -1036,11 +996,6 @@
    "secret": "eed5333365c13229e0cc6430700259fb16726f62696e2e6272656e6b746563682e636f6d"
   },
   {
-   "server": "robin.valencaroast.com",
-   "port": 8443,
-   "secret": "ee375ea1c51c7006b9c3276f31e9f792b2726f62696e2e76616c656e6361726f6173742e636f6d"
-  },
-  {
    "server": "roto.sincevidaokthen.co.uk",
    "port": 443,
    "secret": "fdd43249ee326ee78fc3d8e8fdb1f2e7"
@@ -1061,14 +1016,14 @@
    "secret": "eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275"
   },
   {
-   "server": "silverslate.dornavolt.com",
-   "port": 8443,
-   "secret": "ee1824afb26d32c106f78924c784be840d73696c766572736c6174652e646f726e61766f6c742e636f6d"
-  },
-  {
    "server": "sky.dornavolt.com",
    "port": 8443,
    "secret": "ee6c84985905d9392c3aaac168ce73501c736b792e646f726e61766f6c742e636f6d"
+  },
+  {
+   "server": "Sorena.ir.igakwvwa.info",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
    "server": "Speed-speed.co.uk.",
@@ -1111,11 +1066,6 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "swanlemon.brenktech.com",
-   "port": 8443,
-   "secret": "eeef8977bfcab84465b324fadc0fd99bd87377616e6c656d6f6e2e6272656e6b746563682e636f6d"
-  },
-  {
    "server": "tablEs.tamarwood.com",
    "port": 8443,
    "secret": "ee28082c3f326f60a2559737e719b5afad616c646572706174682e6272656e6b746563682e636f6d"
@@ -1144,11 +1094,6 @@
    "server": "top.fastprx.top",
    "port": 443,
    "secret": "ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275"
-  },
-  {
-   "server": "trailbrook.valencaroast.com",
-   "port": 8443,
-   "secret": "ee930f828335e7d5b9230f423732a51482747261696c62726f6f6b2e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "trailquill.valencaroast.com",
@@ -1216,5 +1161,5 @@
    "secret": "ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70"
   }
  ],
- "count": 243
+ "count": 232
 }
