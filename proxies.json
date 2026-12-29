@@ -1,6 +1,11 @@
 {
  "proxies": [
   {
+   "server": "116.203.34.169",
+   "port": 443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "135.181.74.183",
    "port": 443,
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
@@ -78,6 +83,11 @@
   {
    "server": "3etare.co.uk.",
    "port": 8443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "45.133.209.41",
+   "port": 443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
@@ -231,16 +241,6 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "85.133.196.35",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "85.133.196.40",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "85.133.196.45",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
@@ -296,6 +296,11 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
+   "server": "85.133.219.114",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "85.133.219.120",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
@@ -326,11 +331,6 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "85.133.219.34",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
    "server": "85.133.219.37",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
@@ -342,16 +342,6 @@
   },
   {
    "server": "85.133.219.41",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "85.133.219.42",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "85.133.219.43",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
@@ -387,6 +377,11 @@
   },
   {
    "server": "95.217.1.204",
+   "port": 443,
+   "secret": "ddbb534a4866e44d0e7cbb1b1d9cf0165a7777772e636c6f7564666c6172652e636f6d"
+  },
+  {
+   "server": "95.217.15.118",
    "port": 443,
    "secret": "ddbb534a4866e44d0e7cbb1b1d9cf0165a7777772e636c6f7564666c6172652e636f6d"
   },
@@ -456,11 +451,6 @@
    "secret": "ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c"
   },
   {
-   "server": "bayhaven.valencaroast.com",
-   "port": 8443,
-   "secret": "ee4ceaa9419c02ddc0299ce83598280d72626179686176656e2e76616c656e6361726f6173742e636f6d"
-  },
-  {
    "server": "baymeadow.valencaroast.com",
    "port": 8443,
    "secret": "eed242117f265be868ba9e8d247750b9626261796d6561646f772e76616c656e6361726f6173742e636f6d"
@@ -519,6 +509,11 @@
    "server": "Cafe.orchardloaf.com",
    "port": 8443,
    "secret": "eec2dfc4ef6b76197ee6b0cbe801a024f16d69737472696467652e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "server": "caKeS.cedarbakes.com",
+   "port": 8443,
+   "secret": "ee9077f66b2c6a06fa59d8da417576a56d6f616b2e74617276656e6c6f6769632e636f6d"
   },
   {
    "server": "caKEs.cedarbakes.com",
@@ -606,14 +601,14 @@
    "secret": "eecac99ecf849825c59b9dcad58c449cd8636f6d6574736167652e6272656e6b746563682e636f6d"
   },
   {
-   "server": "crestmIsT.velvetwindow.cc",
-   "port": 8443,
-   "secret": "eeaf7f6f53296502f28927ec2998b1e69363726573746d6973742e76656c76657477696e646f772e6363"
-  },
-  {
    "server": "deLiVery.tamarwood.com",
    "port": 8443,
    "secret": "ee0cadff10d214940c11d8c2047aa1ff45616c646572706174682e6272656e6b746563682e636f6d"
+  },
+  {
+   "server": "delivErY.tamarwood.com",
+   "port": 8443,
+   "secret": "ee9077f66b2c6a06fa59d8da417576a56d616c646572706174682e6272656e6b746563682e636f6d"
   },
   {
    "server": "dns.speed-benz.co.uk",
@@ -736,11 +731,6 @@
    "secret": "eeeda93dfc1ee9042481314271b1b3f53f6b372e70727874672e746f70"
   },
   {
-   "server": "kite.brenktech.com",
-   "port": 8443,
-   "secret": "ee69aa841f73ba7e3785a2a37d26b65c3a6b6974652e6272656e6b746563682e636f6d"
-  },
-  {
    "server": "kitty.murka.fun",
    "port": 443,
    "secret": "eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65"
@@ -751,14 +741,14 @@
    "secret": "ee888877776666555544443333222211117474322e6d79726b612e6469676974616c"
   },
   {
-   "server": "lAKe.heronglade.space",
-   "port": 443,
-   "secret": "eeaf7f6f53296502f28927ec2998b1e6936c616b652e6865726f6e676c6164652e7370616365"
-  },
-  {
    "server": "laNternloaf.com",
    "port": 8443,
    "secret": "ee2f3bfee1270930aaed547a3c863db2d56865617468706174682e646f726e61766f6c742e636f6d"
+  },
+  {
+   "server": "LanteRnloaf.com",
+   "port": 8443,
+   "secret": "eea8dd1270a12b0e5c8e35d5869c4e276a6865617468706174682e646f726e61766f6c742e636f6d"
   },
   {
    "server": "lemon.dornavolt.com",
@@ -838,11 +828,6 @@
   {
    "server": "mistridge.valencaroast.com",
    "port": 8443,
-   "secret": "ee4ceaa9419c02ddc0299ce83598280d726d69737472696467652e76616c656e6361726f6173742e636f6d"
-  },
-  {
-   "server": "mistridge.valencaroast.com",
-   "port": 8443,
    "secret": "ee65a5f91b1f1764efca6f3eac760863b36d69737472696467652e76616c656e6361726f6173742e636f6d"
   },
   {
@@ -904,6 +889,11 @@
    "server": "opalglade.brenktech.com",
    "port": 8443,
    "secret": "eed86dad42c8c59439f3bba221a381c6b26f70616c676c6164652e6272656e6b746563682e636f6d"
+  },
+  {
+   "server": "orbikad2.co.uk",
+   "port": 4443,
+   "secret": "ee79e7010200010007f0030386e24c3add626973636f7474692e79656b74616e65742e636f6d"
   },
   {
    "server": "orchardloAf.com",
@@ -996,6 +986,11 @@
    "secret": "ee2f3bfee1270930aaed547a3c863db2d572697665722e6b657374726f627974652e636f6d"
   },
   {
+   "server": "qUincebaRn.com",
+   "port": 8443,
+   "secret": "eea8dd1270a12b0e5c8e35d5869c4e276a72697665722e6b657374726f627974652e636f6d"
+  },
+  {
    "server": "recipES.orchardloaf.com",
    "port": 8443,
    "secret": "ee704fac4efe26f7011c97bcd5bd80a9246d69737472696467652e76616c656e6361726f6173742e636f6d"
@@ -1061,11 +1056,6 @@
    "secret": "ee704fac4efe26f7011c97bcd5bd80a92462617972696467652e76616c656e6361726f6173742e636f6d"
   },
   {
-   "server": "sun.brenktech.com",
-   "port": 8443,
-   "secret": "ee69aa841f73ba7e3785a2a37d26b65c3a73756e2e6272656e6b746563682e636f6d"
-  },
-  {
    "server": "support.infinityhalo.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -1094,11 +1084,6 @@
    "server": "tg.veter-vpn.click",
    "port": 443,
    "secret": "83e8079788d28caf7f76b88e295ba451"
-  },
-  {
-   "server": "tg1.chadvpn.shop",
-   "port": 853,
-   "secret": "ee9640d98ca01722207589559f2a82a4967467312e6368616476706e2e73686f70"
   },
   {
    "server": "top.fastprx.top",
@@ -1161,5 +1146,5 @@
    "secret": "ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70"
   }
  ],
- "count": 232
+ "count": 229
 }
