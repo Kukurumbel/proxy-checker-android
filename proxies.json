@@ -16,11 +16,6 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "135.181.74.183",
-   "port": 443,
-   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
-  },
-  {
    "server": "138.199.196.8",
    "port": 8443,
    "secret": "dd104462821249bd7ac519130220c25d09"
@@ -89,11 +84,6 @@
    "server": "2.28.74.20",
    "port": 443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "213.207.241.23",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
   },
   {
    "server": "3etare.co.uk.",
@@ -336,6 +326,11 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
+   "server": "85.133.219.136",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "85.133.219.37",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
@@ -349,11 +344,6 @@
    "server": "85.133.219.48",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "91.107.140.144",
-   "port": 443,
-   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
    "server": "91.107.180.53",
@@ -431,6 +421,11 @@
    "secret": "ee65a5f91b1f1764efca6f3eac760863b3626179706174682e76616c656e6361726f6173742e636f6d"
   },
   {
+   "server": "Best-persian.ir.ayolavqisvajk-jj.info.",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "bimeh.my-moon.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -451,6 +446,11 @@
    "secret": "ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70"
   },
   {
+   "server": "brEaD.orchardloaf.com",
+   "port": 8443,
+   "secret": "ee1cf90b2f4797f2b28f4a5a1a90116fb96d69737472696467652e76616c656e6361726f6173742e636f6d"
+  },
+  {
    "server": "BreAd.orchardloaf.com",
    "port": 8443,
    "secret": "eef50bcd871b08afe3a84c40f1c66492cf6d69737472696467652e76616c656e6361726f6173742e636f6d"
@@ -469,6 +469,16 @@
    "server": "bUns.lanternloaf.com",
    "port": 8443,
    "secret": "ee17749404d562f64136ba25c6f4163d796865617468706174682e646f726e61766f6c742e636f6d"
+  },
+  {
+   "server": "bunS.lanternloaf.com",
+   "port": 8443,
+   "secret": "eef784e8797744f338084d4401fe3f7eac6865617468706174682e646f726e61766f6c742e636f6d"
+  },
+  {
+   "server": "Cafe.orchardloaf.com",
+   "port": 8443,
+   "secret": "ee22df97a1280e366d62e39f70bb900df66d69737472696467652e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "Cafe.orchardloaf.com",
@@ -571,14 +581,14 @@
    "secret": "eebd3a46a0ceff4894e2a14c9b28743dbd6f616b2e74617276656e6c6f6769632e636f6d"
   },
   {
+   "server": "ceRAmics.harborkiln.com",
+   "port": 8443,
+   "secret": "ee22df97a1280e366d62e39f70bb900df662617972696467652e76616c656e6361726f6173742e636f6d"
+  },
+  {
    "server": "chak-chak.kemerovo.online",
    "port": 443,
    "secret": "ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65"
-  },
-  {
-   "server": "cometsage.brenktech.com",
-   "port": 8443,
-   "secret": "eecac99ecf849825c59b9dcad58c449cd8636f6d6574736167652e6272656e6b746563682e636f6d"
   },
   {
    "server": "cruSt.lanternloaf.com",
@@ -639,6 +649,11 @@
    "server": "freeconnect.lol",
    "port": 443,
    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
+  },
+  {
+   "server": "galleRy.harborkiln.com",
+   "port": 8443,
+   "secret": "ee1cf90b2f4797f2b28f4a5a1a90116fb962617972696467652e76616c656e6361726f6173742e636f6d"
   },
   {
    "server": "gaLlery.harborkiln.com",
@@ -726,6 +741,11 @@
    "secret": "eebeffee0a0a710b522f3c2ed78712d4c372697665722e6b657374726f627974652e636f6d"
   },
   {
+   "server": "jAms.quincebarn.com",
+   "port": 8443,
+   "secret": "eef784e8797744f338084d4401fe3f7eac72697665722e6b657374726f627974652e636f6d"
+  },
+  {
    "server": "jhndoes.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -754,11 +774,6 @@
    "server": "LanteRnloaf.com",
    "port": 8443,
    "secret": "eea8dd1270a12b0e5c8e35d5869c4e276a6865617468706174682e646f726e61766f6c742e636f6d"
-  },
-  {
-   "server": "lemonzephyr.brenktech.com",
-   "port": 8443,
-   "secret": "eecac99ecf849825c59b9dcad58c449cd86c656d6f6e7a65706879722e6272656e6b746563682e636f6d"
   },
   {
    "server": "matrixxx.vip",
@@ -901,6 +916,11 @@
    "secret": "ee79e7010200010007f0030386e24c3add626973636f7474692e79656b74616e65742e636f6d"
   },
   {
+   "server": "OrcharD.quincebarn.com",
+   "port": 8443,
+   "secret": "eea4aa4dfde86dffb0ebcd0e0974c6ec8c72697665722e6b657374726f627974652e636f6d"
+  },
+  {
    "server": "orchardloAf.com",
    "port": 8443,
    "secret": "ee66d1339c057c608b2af321daef9ce6596d69737472696467652e76616c656e6361726f6173742e636f6d"
@@ -939,6 +959,11 @@
    "server": "pastrY.lanternloaf.com",
    "port": 8443,
    "secret": "ee906edd65b59fa18ee8618b51ffa7e7ae6865617468706174682e646f726e61766f6c742e636f6d"
+  },
+  {
+   "server": "pasTRy.lanternloaf.com",
+   "port": 8443,
+   "secret": "eea4aa4dfde86dffb0ebcd0e0974c6ec8c6865617468706174682e646f726e61766f6c742e636f6d"
   },
   {
    "server": "pastRY.lanternloaf.com",
@@ -1019,11 +1044,6 @@
    "server": "recipES.orchardloaf.com",
    "port": 8443,
    "secret": "ee704fac4efe26f7011c97bcd5bd80a9246d69737472696467652e76616c656e6361726f6173742e636f6d"
-  },
-  {
-   "server": "ru-download.antenna-mzt.live",
-   "port": 443,
-   "secret": "eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665"
   },
   {
    "server": "Rudmoain.co.uk.",
@@ -1181,5 +1201,5 @@
    "secret": "ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70"
   }
  ],
- "count": 236
+ "count": 240
 }
