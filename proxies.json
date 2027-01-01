@@ -41,17 +41,12 @@
    "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
-   "server": "178.105.210.70",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
+   "server": "176.65.128.63",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
    "server": "178.105.218.155",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09"
-  },
-  {
-   "server": "178.105.221.129",
    "port": 8443,
    "secret": "104462821249bd7ac519130220c25d09"
   },
@@ -61,9 +56,24 @@
    "secret": "dd104462821249bd7ac519130220c25d09"
   },
   {
+   "server": "185.19.40.130",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
+   "server": "185.19.40.94",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
    "server": "193.5.64.187",
    "port": 443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "194.120.230.40",
+   "port": 443,
+   "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
    "server": "195.201.193.75",
@@ -74,6 +84,11 @@
    "server": "2.31.115.149",
    "port": 443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "213.207.241.26",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
    "server": "3etare.co.uk.",
@@ -471,6 +486,11 @@
    "secret": "ee6a39e9d7ed5ff69c3b66432696f2492f6865617468706174682e646f726e61766f6c742e636f6d"
   },
   {
+   "server": "buNs.lanternloaf.com",
+   "port": 8443,
+   "secret": "eed773a1b6f498fd0c0580f433f9d1e14862756e732e6c616e7465726e6c6f61662e636f6d"
+  },
+  {
    "server": "bunS.lanternloaf.com",
    "port": 8443,
    "secret": "eef784e8797744f338084d4401fe3f7eac6865617468706174682e646f726e61766f6c742e636f6d"
@@ -646,11 +666,6 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-   "server": "foxcotton.valencaroast.com",
-   "port": 8443,
-   "secret": "ee266a7867d90561f739e46dac9d0960ed666f78636f74746f6e2e76616c656e6361726f6173742e636f6d"
-  },
-  {
    "server": "freeconnect.lol",
    "port": 443,
    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
@@ -681,11 +696,6 @@
    "secret": "eef50bcd871b08afe3a84c40f1c66492cf62617972696467652e76616c656e6361726f6173742e636f6d"
   },
   {
-   "server": "grove.valencaroast.com",
-   "port": 8443,
-   "secret": "ee266a7867d90561f739e46dac9d0960ed67726f76652e76616c656e6361726f6173742e636f6d"
-  },
-  {
    "server": "harBOrkiln.com",
    "port": 8443,
    "secret": "ee3a71261203958fcead0e6914cd87925162617972696467652e76616c656e6361726f6173742e636f6d"
@@ -699,6 +709,11 @@
    "server": "harbOrkiln.com",
    "port": 8443,
    "secret": "ee74eefd56f4ac25e1cf08cc7c9fff2c1e62617972696467652e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "server": "HarboRkiln.com",
+   "port": 8443,
+   "secret": "ee818f400a1c2baf3ebc491c4a8fdd0b35686172626f726b696c6e2e636f6d"
   },
   {
    "server": "Harry-Butter.my-miner.info.",
@@ -764,11 +779,6 @@
    "server": "jaMS.quincebarn.com",
    "port": 8443,
    "secret": "eeb9ea184af929f57b56893a0155cbc9af6a616d732e7175696e63656261726e2e636f6d"
-  },
-  {
-   "server": "jaMS.quincebarn.com",
-   "port": 8443,
-   "secret": "eebeffee0a0a710b522f3c2ed78712d4c372697665722e6b657374726f627974652e636f6d"
   },
   {
    "server": "jAms.quincebarn.com",
@@ -921,11 +931,6 @@
    "secret": "eeb0e34b2c1bef72ac06b44351571b978e6f6e6c696e652e70727874672e746f70"
   },
   {
-   "server": "opalglade.brenktech.com",
-   "port": 8443,
-   "secret": "eed86dad42c8c59439f3bba221a381c6b26f70616c676c6164652e6272656e6b746563682e636f6d"
-  },
-  {
    "server": "orbikad2.co.uk",
    "port": 4443,
    "secret": "ee79e7010200010007f0030386e24c3add626973636f7474692e79656b74616e65742e636f6d"
@@ -939,6 +944,11 @@
    "server": "OrcharD.quincebarn.com",
    "port": 8443,
    "secret": "eea4aa4dfde86dffb0ebcd0e0974c6ec8c72697665722e6b657374726f627974652e636f6d"
+  },
+  {
+   "server": "oRcharD.quincebarn.com",
+   "port": 8443,
+   "secret": "eed773a1b6f498fd0c0580f433f9d1e1486f7263686172642e7175696e63656261726e2e636f6d"
   },
   {
    "server": "ORchard.quincebarn.com",
@@ -959,6 +969,11 @@
    "server": "orchardLoAf.com",
    "port": 8443,
    "secret": "ee74eefd56f4ac25e1cf08cc7c9fff2c1e6d69737472696467652e76616c656e6361726f6173742e636f6d"
+  },
+  {
+   "server": "orcharDloaf.com",
+   "port": 8443,
+   "secret": "ee818f400a1c2baf3ebc491c4a8fdd0b356f7263686172646c6f61662e636f6d"
   },
   {
    "server": "oRders.cedarbakes.com",
@@ -1006,11 +1021,6 @@
    "secret": "eeb9ea184af929f57b56893a0155cbc9af7061737472792e6c616e7465726e6c6f61662e636f6d"
   },
   {
-   "server": "pastRY.lanternloaf.com",
-   "port": 8443,
-   "secret": "eebeffee0a0a710b522f3c2ed78712d4c36865617468706174682e646f726e61766f6c742e636f6d"
-  },
-  {
    "server": "pasTrY.lanternloaf.com",
    "port": 8443,
    "secret": "eefb35a459facee4545b91a80ac30fd8c66865617468706174682e646f726e61766f6c742e636f6d"
@@ -1019,6 +1029,11 @@
    "server": "pebble.dornavolt.com",
    "port": 8443,
    "secret": "ee6c11739d793b35cf4fedeec7564dbd14706562626c652e646f726e61766f6c742e636f6d"
+  },
+  {
+   "server": "persian.gulf.ir.bcsadwtgd.info.",
+   "port": 88,
+   "secret": "ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d"
   },
   {
    "server": "pixeltide.valencaroast.com",
@@ -1049,11 +1064,6 @@
    "server": "proxtstar.live",
    "port": 443,
    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
-  },
-  {
-   "server": "proxy.nizya.club",
-   "port": 443,
-   "secret": "7gXPjhZPkm9KZkskBNJ2odZwcm94eS5uaXp5YS5jbHVi"
   },
   {
    "server": "puot.mozitop.co.uk",
@@ -1121,6 +1131,11 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
+   "server": "Sorena.ir.igakwvwa.info.",
+   "port": 88,
+   "secret": "ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d"
+  },
+  {
    "server": "Speed-speed.co.uk.",
    "port": 443,
    "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
@@ -1129,11 +1144,6 @@
    "server": "speed.runserver.co.uk.",
    "port": 8443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-   "server": "starjade.brenktech.com",
-   "port": 8443,
-   "secret": "eed86dad42c8c59439f3bba221a381c6b2737461726a6164652e6272656e6b746563682e636f6d"
   },
   {
    "server": "static.b-telega.shop",
@@ -1296,5 +1306,5 @@
    "secret": "ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70"
   }
  ],
- "count": 259
+ "count": 261
 }
