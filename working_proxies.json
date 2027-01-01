@@ -4,63 +4,81 @@
    "server": "94.183.203.127",
    "port": 443,
    "secret": "8ab657a7dc20c566dec2da8c37fca122",
-   "ping": 143
+   "ping": 86
   },
   {
-   "server": "144.31.148.11",
-   "port": 443,
-   "secret": "db047914d9f76a203ca9e2d3d78edd03",
-   "ping": 149
-  },
-  {
-   "server": "49.13.190.14",
-   "port": 8443,
+   "server": "195.201.193.75",
+   "port": 4455,
    "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 149
+   "ping": 95
   },
   {
    "server": "138.199.216.233",
    "port": 8443,
    "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 150
-  },
-  {
-   "server": "178.105.218.155",
-   "port": 8443,
-   "secret": "104462821249bd7ac519130220c25d09",
-   "ping": 150
-  },
-  {
-   "server": "138.199.196.8",
-   "port": 8443,
-   "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 151
+   "ping": 97
   },
   {
    "server": "138.199.220.230",
    "port": 8443,
    "secret": "dd104462821249bd7ac519130220c25d09",
-   "ping": 151
+   "ping": 98
+  },
+  {
+   "server": "49.13.190.14",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 99
+  },
+  {
+   "server": "144.31.148.11",
+   "port": 443,
+   "secret": "db047914d9f76a203ca9e2d3d78edd03",
+   "ping": 100
+  },
+  {
+   "server": "138.199.196.8",
+   "port": 8443,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 104
+  },
+  {
+   "server": "65.109.176.240",
+   "port": 443,
+   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+   "ping": 113
+  },
+  {
+   "server": "65.109.189.206",
+   "port": 443,
+   "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+   "ping": 113
+  },
+  {
+   "server": "185.19.40.108",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "ping": 118
   },
   {
    "server": "bo0ji.co.uk.",
    "port": 443,
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 177
+   "ping": 137
   },
   {
    "server": "broxy.saatchi.space",
    "port": 443,
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 240
+   "ping": 138
   },
   {
    "server": "pr.6ml.ir",
    "port": 443,
    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-   "ping": 404
+   "ping": 289
   }
  ],
- "count": 10,
- "checked": 252
+ "count": 13,
+ "checked": 259
 }
