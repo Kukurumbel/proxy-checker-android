@@ -66,6 +66,11 @@
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
+   "server": "195.201.193.75",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09"
+  },
+  {
    "server": "2.31.115.149",
    "port": 443,
    "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
@@ -126,6 +131,11 @@
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
+   "server": "62.60.223.135",
+   "port": 8080,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
    "server": "62.60.223.15",
    "port": 8080,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
@@ -138,6 +148,11 @@
   {
    "server": "62.60.223.170",
    "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+   "server": "62.60.223.175",
+   "port": 8080,
    "secret": "EERighJJvXrFGRMCIMJdCQ"
   },
   {
@@ -761,6 +776,11 @@
    "secret": "ee2f3bfee1270930aaed547a3c863db2d56865617468706174682e646f726e61766f6c742e636f6d"
   },
   {
+   "server": "laNternloaf.com",
+   "port": 8443,
+   "secret": "eea35d56150622d57095c7860a198535726c616e7465726e6c6f61662e636f6d"
+  },
+  {
    "server": "LanteRnloaf.com",
    "port": 8443,
    "secret": "eea8dd1270a12b0e5c8e35d5869c4e276a6865617468706174682e646f726e61766f6c742e636f6d"
@@ -1006,6 +1026,11 @@
    "secret": "ee2f3bfee1270930aaed547a3c863db2d572697665722e6b657374726f627974652e636f6d"
   },
   {
+   "server": "quinceBarn.com",
+   "port": 8443,
+   "secret": "eea35d56150622d57095c7860a198535727175696e63656261726e2e636f6d"
+  },
+  {
    "server": "qUincebaRn.com",
    "port": 8443,
    "secret": "eea8dd1270a12b0e5c8e35d5869c4e276a72697665722e6b657374726f627974652e636f6d"
@@ -1141,11 +1166,6 @@
    "secret": "ee47865459ee8e60d17b7374b5c7b53d0874656c65646f6d656e2e6c6f6c"
   },
   {
-   "server": "tg.veter-vpn.click",
-   "port": 443,
-   "secret": "83e8079788d28caf7f76b88e295ba451"
-  },
-  {
    "server": "top.fastprx.top",
    "port": 443,
    "secret": "ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275"
@@ -1206,5 +1226,5 @@
    "secret": "ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70"
   }
  ],
- "count": 241
+ "count": 245
 }
